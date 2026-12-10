@@ -39927,18 +39927,6 @@
     "symbol": "LAL",
     "data": [
       {
-        "open": 7.21,
-        "close": 7.09
-      },
-      {
-        "open": 7.19,
-        "close": 8.66
-      },
-      {
-        "open": 8.52,
-        "close": 8.53
-      },
-      {
         "open": 8.37,
         "close": 9.13
       },
@@ -67251,37 +67239,37 @@
     "symbol": "STEELCITY",
     "data": [
       {
-        "open": 79.27,
-        "close": 76.83
+        "open": 78.35,
+        "close": 75.94
       },
       {
-        "open": 77.15,
-        "close": 76.11
+        "open": 76.26,
+        "close": 75.23
       },
       {
-        "open": 77.53,
-        "close": 74.43
+        "open": 76.64,
+        "close": 73.57
       },
       {
-        "open": 75.55,
-        "close": 82.96
+        "open": 74.68,
+        "close": 82.01
       },
       {
-        "open": 84.8,
-        "close": 81.35
+        "open": 83.82,
+        "close": 80.41
       },
       {
-        "open": 82.39,
-        "close": 77.48
+        "open": 81.44,
+        "close": 76.59
       },
       {
-        "open": 78.98,
-        "close": 84.57
+        "open": 78.07,
+        "close": 83.6
       }
     ],
     "trend": "UP",
-    "last_green_open": 75.55,
-    "last_red_open": 82.39
+    "last_green_open": 74.68,
+    "last_red_open": 81.44
   },
   {
     "symbol": "STEELXIND",
