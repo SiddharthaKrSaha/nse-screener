@@ -1,203 +1,303 @@
 [
   {
-    "symbol": "3IINFOLTD",
-    "cmp": 16.18,
+    "symbol": "3MINDIA",
+    "cmp": 27090.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 16.6,
-    "last_red_open": 16.7
+    "last_green_open": 27695.0,
+    "last_red_open": 27900.0
   },
   {
     "symbol": "3PLAND",
-    "cmp": 29.49,
+    "cmp": 27.59,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 29.57,
-    "last_red_open": 30.0
+    "last_green_open": 29.2,
+    "last_red_open": 29.49
   },
   {
     "symbol": "5PAISA",
-    "cmp": 307.55,
+    "cmp": 298.95,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 328.65,
-    "last_red_open": 319.9
+    "last_red_open": 306.0
   },
   {
-    "symbol": "AAREYDRUGS",
-    "cmp": 122.63,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 117.0,
-    "last_red_open": 119.47
-  },
-  {
-    "symbol": "AARTIPHARM",
-    "cmp": 1183.3,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1140.7,
-    "last_red_open": 1170.0
-  },
-  {
-    "symbol": "ACC",
-    "cmp": 1050.4,
+    "symbol": "AAATECH",
+    "cmp": 83.78,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1175.6,
-    "last_red_open": 1110.5
+    "last_green_open": 86.0,
+    "last_red_open": 86.14
   },
   {
-    "symbol": "ACEINTEG",
-    "cmp": 15.29,
+    "symbol": "ABAN",
+    "cmp": 11.49,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 15.0,
-    "last_red_open": 15.5
+    "last_green_open": 13.92,
+    "last_red_open": 12.28
   },
   {
-    "symbol": "ACI",
-    "cmp": 555.95,
+    "symbol": "ABB",
+    "cmp": 7573.0,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 554.6,
-    "last_red_open": 561.7
+    "last_green_open": 7490.0,
+    "last_red_open": 7535.0
+  },
+  {
+    "symbol": "ABLBL",
+    "cmp": 70.94,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 71.21,
+    "last_red_open": 72.58
+  },
+  {
+    "symbol": "ACUTAAS",
+    "cmp": 4525.0,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 4357.8,
+    "last_red_open": 4302.0
   },
   {
     "symbol": "ADANIENT",
-    "cmp": 2265.8,
+    "cmp": 2260.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 2611.1,
-    "last_red_open": 2416.1
+    "last_red_open": 2278.0
   },
   {
-    "symbol": "ADANIPORTS",
-    "cmp": 1816.2,
+    "symbol": "ADFFOODS",
+    "cmp": 233.61,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1828.0,
-    "last_red_open": 1837.2
-  },
-  {
-    "symbol": "ADANIPOWER",
-    "cmp": 186.83,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 191.07,
-    "last_red_open": 189.0
+    "last_green_open": 256.6,
+    "last_red_open": 244.7
   },
   {
     "symbol": "ADOR",
-    "cmp": 1328.6,
+    "cmp": 1321.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1391.7,
-    "last_red_open": 1372.1
+    "last_green_open": 1322.0,
+    "last_red_open": 1355.1
+  },
+  {
+    "symbol": "ADVAIT",
+    "cmp": 1663.6,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1837.3,
+    "last_red_open": 1698.9
   },
   {
     "symbol": "ADVANCE",
-    "cmp": 111.39,
+    "cmp": 100.78,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 114.8,
-    "last_red_open": 115.0
+    "last_red_open": 111.39
   },
   {
-    "symbol": "ADVENZYMES",
-    "cmp": 305.8,
+    "symbol": "AEGISLOG",
+    "cmp": 1574.1,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 288.85,
-    "last_red_open": 290.0
+    "last_green_open": 1479.0,
+    "last_red_open": 1382.1
   },
   {
-    "symbol": "AETHER",
-    "cmp": 2030.4,
+    "symbol": "AEGISVOPAK",
+    "cmp": 320.0,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 1932.1,
-    "last_red_open": 1945.0
+    "last_green_open": 310.7,
+    "last_red_open": 311.55
   },
   {
     "symbol": "AFCONS",
-    "cmp": 196.2,
+    "cmp": 188.57,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 222.0,
-    "last_red_open": 195.01
+    "last_green_open": 193.84,
+    "last_red_open": 195.3
   },
   {
-    "symbol": "AGI",
-    "cmp": 609.05,
+    "symbol": "AFIL",
+    "cmp": 7.23,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 626.2,
-    "last_red_open": 636.9
+    "last_green_open": 8.24,
+    "last_red_open": 8.81
   },
   {
-    "symbol": "AHLEAST",
-    "cmp": 138.07,
+    "symbol": "AHCL",
+    "cmp": 26.96,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 141.13,
-    "last_red_open": 142.64
+    "last_green_open": 25.3,
+    "last_red_open": 25.72
+  },
+  {
+    "symbol": "AHLADA",
+    "cmp": 36.71,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 37.01,
+    "last_red_open": 37.5
+  },
+  {
+    "symbol": "AIRAN",
+    "cmp": 12.57,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 13.36,
+    "last_red_open": 13.1
+  },
+  {
+    "symbol": "AIROLAM",
+    "cmp": 104.18,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 101.5,
+    "last_red_open": 100.8
+  },
+  {
+    "symbol": "AJAXENGG",
+    "cmp": 748.9,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 660.05,
+    "last_red_open": 652.05
   },
   {
     "symbol": "AJOONI",
-    "cmp": 2.79,
+    "cmp": 2.73,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 2.94,
-    "last_red_open": 2.94
+    "last_green_open": 2.77,
+    "last_red_open": 2.81
+  },
+  {
+    "symbol": "AKSHOPTFBR",
+    "cmp": 5.4,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 5.6,
+    "last_red_open": 5.75
   },
   {
     "symbol": "AKUMS",
-    "cmp": 936.2,
+    "cmp": 963.85,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 898.5,
-    "last_red_open": 896.15
+    "last_green_open": 941.65,
+    "last_red_open": 940.0
+  },
+  {
+    "symbol": "ALIVUS",
+    "cmp": 1509.1,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 1468.7,
+    "last_red_open": 1406.9
+  },
+  {
+    "symbol": "ALLTIME",
+    "cmp": 191.36,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 192.1,
+    "last_red_open": 193.59
+  },
+  {
+    "symbol": "ALMONDZ",
+    "cmp": 14.84,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 16.8,
+    "last_red_open": 16.37
+  },
+  {
+    "symbol": "ALPA",
+    "cmp": 48.42,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 51.1,
+    "last_red_open": 50.0
+  },
+  {
+    "symbol": "AMAGI",
+    "cmp": 593.45,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 555.0,
+    "last_red_open": 547.0
   },
   {
     "symbol": "AMBICAAGAR",
@@ -207,907 +307,1027 @@
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 22.3,
-    "last_red_open": 22.9
+    "last_red_open": 21.78
   },
   {
     "symbol": "AMBIKCO",
-    "cmp": 1428.4,
+    "cmp": 1404.8,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 1466.1,
-    "last_red_open": 1497.7
+    "last_red_open": 1422.0
   },
   {
-    "symbol": "AMBUJACEM",
-    "cmp": 324.25,
+    "symbol": "ANTGRAPHIC",
+    "cmp": 0.6,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 362.1,
-    "last_red_open": 350.05
+    "last_green_open": 0.67,
+    "last_red_open": 0.63
   },
   {
-    "symbol": "AMJLAND",
-    "cmp": 31.13,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 32.31,
-    "last_red_open": 32.25
-  },
-  {
-    "symbol": "AMNPLST",
-    "cmp": 135.91,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 147.04,
-    "last_red_open": 141.99
-  },
-  {
-    "symbol": "ANANDRATHI",
-    "cmp": 2510.0,
+    "symbol": "ANTHEM",
+    "cmp": 1071.0,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 2397.9,
-    "last_red_open": 2440.0
+    "last_green_open": 1029.0,
+    "last_red_open": 1058.9
   },
   {
-    "symbol": "ANDHRAPAP",
-    "cmp": 60.17,
+    "symbol": "APCL",
+    "cmp": 79.8,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 60.27,
-    "last_red_open": 61.1
+    "last_green_open": 81.0,
+    "last_red_open": 81.7
   },
   {
-    "symbol": "ANKITMETAL",
-    "cmp": 1.54,
+    "symbol": "APCOTEXIND",
+    "cmp": 475.5,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1.56,
-    "last_red_open": 1.64
+    "last_green_open": 478.7,
+    "last_red_open": 485.0
   },
   {
-    "symbol": "ANTELOPUS",
-    "cmp": 749.65,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 836.4,
-    "last_red_open": 746.8
-  },
-  {
-    "symbol": "ANUHPHR",
-    "cmp": 77.96,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 78.08,
-    "last_red_open": 79.45
-  },
-  {
-    "symbol": "APOLLOHOSP",
-    "cmp": 9596.0,
+    "symbol": "APLLTD",
+    "cmp": 1198.9,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 9542.0,
-    "last_red_open": 9350.0
+    "last_green_open": 1160.0,
+    "last_red_open": 1129.9
+  },
+  {
+    "symbol": "APOLLOPIPE",
+    "cmp": 407.65,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 424.7,
+    "last_red_open": 426.95
+  },
+  {
+    "symbol": "APOLSINHOT",
+    "cmp": 1044.1,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1170.0,
+    "last_red_open": 1148.0
   },
   {
     "symbol": "ARCHIDPLY",
-    "cmp": 73.24,
+    "cmp": 72.74,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 74.56,
-    "last_red_open": 78.4
+    "last_red_open": 73.0
   },
   {
-    "symbol": "ARFIN",
-    "cmp": 123.56,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 120.0,
-    "last_red_open": 120.6
-  },
-  {
-    "symbol": "ARSSBL",
-    "cmp": 437.2,
+    "symbol": "ARIHANTCAP",
+    "cmp": 60.64,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 487.85,
-    "last_red_open": 444.6
-  },
-  {
-    "symbol": "ARVIND",
-    "cmp": 568.9,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 555.0,
-    "last_red_open": 550.0
+    "last_green_open": 78.89,
+    "last_red_open": 78.42
   },
   {
     "symbol": "ARVINDFASN",
-    "cmp": 320.25,
+    "cmp": 305.2,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 339.05,
-    "last_red_open": 333.85
+    "last_red_open": 320.45
   },
   {
-    "symbol": "ASAL",
-    "cmp": 400.45,
+    "symbol": "ASHIMASYN",
+    "cmp": 12.04,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 413.0,
-    "last_red_open": 428.7
+    "last_green_open": 12.6,
+    "last_red_open": 12.35
   },
   {
-    "symbol": "ASALCBR",
-    "cmp": 441.55,
+    "symbol": "ASHOKLEY",
+    "cmp": 142.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 503.0,
-    "last_red_open": 479.6
+    "last_green_open": 151.59,
+    "last_red_open": 144.05
   },
   {
-    "symbol": "ASHOKAMET",
-    "cmp": 12.12,
+    "symbol": "ASPINWALL",
+    "cmp": 210.38,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 12.61,
-    "last_red_open": 12.32
+    "last_green_open": 215.23,
+    "last_red_open": 223.7
   },
   {
-    "symbol": "ASIANENE",
-    "cmp": 291.85,
+    "symbol": "ATAM",
+    "cmp": 45.73,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 318.25,
-    "last_red_open": 309.45
+    "last_green_open": 46.53,
+    "last_red_open": 47.0
   },
   {
-    "symbol": "ASTEC",
-    "cmp": 494.5,
+    "symbol": "AURIONPRO",
+    "cmp": 524.45,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 519.8,
-    "last_red_open": 519.3
+    "last_green_open": 646.75,
+    "last_red_open": 571.8
   },
   {
-    "symbol": "ASTERDM",
-    "cmp": 854.55,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 856.1,
-    "last_red_open": 870.0
-  },
-  {
-    "symbol": "ASTRAL",
-    "cmp": 1202.4,
+    "symbol": "AUSOMENT",
+    "cmp": 127.15,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1223.5,
-    "last_red_open": 1228.5
-  },
-  {
-    "symbol": "ASTRAMICRO",
-    "cmp": 1827.1,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1763.1,
-    "last_red_open": 1764.0
-  },
-  {
-    "symbol": "ATHERENERG",
-    "cmp": 2205.0,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 2063.4,
-    "last_red_open": 2050.7
-  },
-  {
-    "symbol": "ATL",
-    "cmp": 23.19,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 23.84,
-    "last_red_open": 24.08
-  },
-  {
-    "symbol": "ATLANTAELE",
-    "cmp": 1324.2,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 1345.0,
-    "last_red_open": 1389.0
-  },
-  {
-    "symbol": "ATULAUTO",
-    "cmp": 352.75,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 386.0,
-    "last_red_open": 377.7
+    "last_green_open": 132.01,
+    "last_red_open": 135.7
   },
   {
     "symbol": "AVALON",
-    "cmp": 2279.6,
+    "cmp": 2415.8,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 2090.4,
+    "last_green_open": 2266.0,
     "last_red_open": 2129.7
   },
   {
-    "symbol": "AVL",
-    "cmp": 480.35,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 487.0,
-    "last_red_open": 488.9
-  },
-  {
     "symbol": "AVONMORE",
-    "cmp": 9.66,
+    "cmp": 8.83,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 10.78,
-    "last_red_open": 10.59
+    "last_red_open": 9.66
   },
   {
-    "symbol": "AWL",
-    "cmp": 156.92,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 158.5,
-    "last_red_open": 158.1
-  },
-  {
-    "symbol": "BANKBARODA",
-    "cmp": 288.95,
+    "symbol": "AVROIND",
+    "cmp": 5.92,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 285.9,
-    "last_red_open": 295.45
+    "last_green_open": 5.27,
+    "last_red_open": 5.2
+  },
+  {
+    "symbol": "BAJAJELEC",
+    "cmp": 255.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 265.25,
+    "last_red_open": 262.0
+  },
+  {
+    "symbol": "BAJAJHIND",
+    "cmp": 16.12,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 17.3,
+    "last_red_open": 16.3
+  },
+  {
+    "symbol": "BALAMINES",
+    "cmp": 1629.6,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1660.0,
+    "last_red_open": 1766.0
+  },
+  {
+    "symbol": "BANARISUG",
+    "cmp": 3090.5,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 3109.5,
+    "last_red_open": 3093.6
   },
   {
     "symbol": "BASF",
-    "cmp": 2988.0,
+    "cmp": 2899.6,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 3031.2,
-    "last_red_open": 3040.6
+    "last_red_open": 2999.0
   },
   {
-    "symbol": "BBOX",
-    "cmp": 1122.6,
+    "symbol": "BATAINDIA",
+    "cmp": 584.2,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 601.95,
+    "last_red_open": 595.5
+  },
+  {
+    "symbol": "BBL",
+    "cmp": 2584.0,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 1016.25,
-    "last_red_open": 1039.5
+    "last_green_open": 2390.0,
+    "last_red_open": 2435.1
   },
   {
     "symbol": "BBTCL",
-    "cmp": 190.98,
+    "cmp": 184.02,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 195.01,
-    "last_red_open": 194.04
+    "last_red_open": 192.9
+  },
+  {
+    "symbol": "BCG",
+    "cmp": 8.03,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 8.09,
+    "last_red_open": 8.09
+  },
+  {
+    "symbol": "BCLIND",
+    "cmp": 26.3,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 26.56,
+    "last_red_open": 26.7
   },
   {
     "symbol": "BCONCEPTS",
-    "cmp": 101.02,
+    "cmp": 98.78,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 125.4,
-    "last_red_open": 103.75
+    "last_green_open": 101.0,
+    "last_red_open": 101.04
   },
   {
-    "symbol": "BFUTILITIE",
-    "cmp": 426.2,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 441.3,
-    "last_red_open": 437.4
-  },
-  {
-    "symbol": "BHARATCOAL",
-    "cmp": 28.24,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 29.96,
-    "last_red_open": 29.23
-  },
-  {
-    "symbol": "BILVYAPAR",
-    "cmp": 3.78,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 3.97,
-    "last_red_open": 3.95
-  },
-  {
-    "symbol": "BIOCON",
-    "cmp": 434.8,
+    "symbol": "BECTORFOOD",
+    "cmp": 233.34,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 420.9,
-    "last_red_open": 381.0
+    "last_green_open": 224.2,
+    "last_red_open": 223.95
+  },
+  {
+    "symbol": "BELRISE",
+    "cmp": 284.75,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 275.45,
+    "last_red_open": 243.5
+  },
+  {
+    "symbol": "BHAGCHEM",
+    "cmp": 160.71,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 172.12,
+    "last_red_open": 167.0
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "cmp": 1990.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 2006.0,
+    "last_red_open": 2022.9
+  },
+  {
+    "symbol": "BIRLANU",
+    "cmp": 1142.7,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1200.1,
+    "last_red_open": 1152.5
   },
   {
     "symbol": "BLAL",
-    "cmp": 157.32,
+    "cmp": 154.46,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 162.5,
-    "last_red_open": 161.85
-  },
-  {
-    "symbol": "BLBLIMITED",
-    "cmp": 13.32,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 13.46,
-    "last_red_open": 13.5
-  },
-  {
-    "symbol": "BLISSGVS",
-    "cmp": 767.05,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 705.1,
-    "last_red_open": 718.0
-  },
-  {
-    "symbol": "BLS",
-    "cmp": 294.43,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 254.95,
-    "last_red_open": 240.4
-  },
-  {
-    "symbol": "BLSE",
-    "cmp": 194.42,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 174.0,
-    "last_red_open": 163.0
+    "last_red_open": 155.35
   },
   {
     "symbol": "BLUECHIP",
-    "cmp": 1.33,
+    "cmp": 1.29,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 1.46,
-    "last_red_open": 1.41
+    "last_red_open": 1.32
   },
   {
-    "symbol": "BOSCHLTD",
-    "cmp": 56600.0,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 57980.0,
-    "last_red_open": 58000.0
-  },
-  {
-    "symbol": "BPL",
-    "cmp": 36.07,
+    "symbol": "BLUSPRING",
+    "cmp": 136.25,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 37.1,
-    "last_red_open": 37.2
+    "last_green_open": 144.62,
+    "last_red_open": 148.5
+  },
+  {
+    "symbol": "BOHRAIND",
+    "cmp": 10.01,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 11.4,
+    "last_red_open": 12.0
+  },
+  {
+    "symbol": "BORORENEW",
+    "cmp": 351.2,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 381.45,
+    "last_red_open": 367.05
+  },
+  {
+    "symbol": "BOROSCI",
+    "cmp": 118.23,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 111.94,
+    "last_red_open": 117.6
+  },
+  {
+    "symbol": "BOSCHLTD",
+    "cmp": 3270.0,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 2907.5,
+    "last_red_open": 2830.0
+  },
+  {
+    "symbol": "BPL",
+    "cmp": 35.64,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 36.0,
+    "last_red_open": 37.5
   },
   {
     "symbol": "BRNL",
-    "cmp": 13.26,
+    "cmp": 12.99,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 14.02,
-    "last_red_open": 13.66
-  },
-  {
-    "symbol": "BSHSL",
-    "cmp": 73.7,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 75.56,
-    "last_red_open": 75.47
+    "last_red_open": 13.88
   },
   {
     "symbol": "BSOFT",
-    "cmp": 266.65,
+    "cmp": 263.8,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 300.0,
-    "last_red_open": 272.0
+    "last_red_open": 270.75
+  },
+  {
+    "symbol": "BYKE",
+    "cmp": 25.77,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 26.24,
+    "last_red_open": 26.19
+  },
+  {
+    "symbol": "CAMPUS",
+    "cmp": 218.07,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 209.0,
+    "last_red_open": 213.0
   },
   {
     "symbol": "CAPILLARY",
-    "cmp": 487.85,
+    "cmp": 470.95,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 490.0,
-    "last_red_open": 490.45
+    "last_green_open": 472.6,
+    "last_red_open": 491.7
   },
   {
-    "symbol": "CAPTRUST",
-    "cmp": 17.62,
+    "symbol": "CARERATING",
+    "cmp": 1697.4,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 1665.3,
+    "last_red_open": 1679.9
+  },
+  {
+    "symbol": "CCHHL",
+    "cmp": 10.79,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 18.3,
-    "last_red_open": 18.9
+    "last_green_open": 11.27,
+    "last_red_open": 11.0
+  },
+  {
+    "symbol": "CENTEXT",
+    "cmp": 15.69,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 16.0,
+    "last_red_open": 15.96
+  },
+  {
+    "symbol": "CENTRUM",
+    "cmp": 18.28,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 18.42,
+    "last_red_open": 19.0
+  },
+  {
+    "symbol": "CENTUM",
+    "cmp": 5445.7,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 5230.0,
+    "last_red_open": 5300.0
   },
   {
     "symbol": "CEWATER",
-    "cmp": 192.66,
+    "cmp": 194.38,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 200.1,
-    "last_red_open": 200.6
+    "last_red_open": 193.6
   },
   {
-    "symbol": "CGCL",
-    "cmp": 238.33,
+    "symbol": "CHALET",
+    "cmp": 938.3,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 245.0,
-    "last_red_open": 250.0
+    "last_green_open": 919.1,
+    "last_red_open": 886.45
   },
   {
-    "symbol": "CHEMCON",
-    "cmp": 168.17,
+    "symbol": "CHAMBLFERT",
+    "cmp": 333.9,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 172.26,
-    "last_red_open": 175.03
+    "last_green_open": 339.9,
+    "last_red_open": 341.0
   },
   {
-    "symbol": "CHEMPLASTS",
-    "cmp": 338.4,
+    "symbol": "CHEVIOT",
+    "cmp": 1028.3,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1042.5,
+    "last_red_open": 1055.5
+  },
+  {
+    "symbol": "CHOLAHLDNG",
+    "cmp": 1349.1,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1416.7,
+    "last_red_open": 1388.8
+  },
+  {
+    "symbol": "CINELINE",
+    "cmp": 85.48,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 86.61,
+    "last_red_open": 91.99
+  },
+  {
+    "symbol": "CLEAN",
+    "cmp": 607.8,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 626.05,
+    "last_red_open": 621.4
+  },
+  {
+    "symbol": "COALINDIA",
+    "cmp": 382.4,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 386.8,
+    "last_red_open": 388.15
+  },
+  {
+    "symbol": "COFFEEDAY",
+    "cmp": 25.94,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 27.0,
+    "last_red_open": 26.42
+  },
+  {
+    "symbol": "COHANCE",
+    "cmp": 600.2,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 329.7,
-    "last_red_open": 325.25
+    "last_green_open": 560.3,
+    "last_red_open": 568.4
   },
   {
-    "symbol": "CINEVISTA",
-    "cmp": 13.15,
+    "symbol": "CONFIPET",
+    "cmp": 54.16,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 13.29,
-    "last_red_open": 13.49
+    "last_green_open": 56.97,
+    "last_red_open": 56.98
   },
   {
-    "symbol": "CIPLA",
-    "cmp": 1525.6,
+    "symbol": "CORALFINAC",
+    "cmp": 24.34,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 25.99,
+    "last_red_open": 26.0
+  },
+  {
+    "symbol": "CREDITACC",
+    "cmp": 882.25,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 958.8,
+    "last_red_open": 902.0
+  },
+  {
+    "symbol": "CREST",
+    "cmp": 322.05,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 335.15,
+    "last_red_open": 331.0
+  },
+  {
+    "symbol": "CSLFINANCE",
+    "cmp": 210.27,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 229.0,
+    "last_red_open": 220.92
+  },
+  {
+    "symbol": "CTE",
+    "cmp": 34.94,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 36.98,
+    "last_red_open": 36.9
+  },
+  {
+    "symbol": "CYIENT",
+    "cmp": 1523.1,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 1508.0,
-    "last_red_open": 1524.0
+    "last_green_open": 1464.8,
+    "last_red_open": 1475.1
   },
   {
-    "symbol": "COFORGE",
-    "cmp": 2309.0,
+    "symbol": "CYIENTDLM",
+    "cmp": 962.75,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 2241.0,
-    "last_red_open": 2268.2
+    "last_green_open": 870.0,
+    "last_red_open": 837.85
   },
   {
-    "symbol": "CONCOR",
-    "cmp": 400.3,
+    "symbol": "DAMODARIND",
+    "cmp": 23.63,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 403.1,
-    "last_red_open": 407.0
-  },
-  {
-    "symbol": "CORDSCABLE",
-    "cmp": 274.6,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 271.25,
-    "last_red_open": 271.0
-  },
-  {
-    "symbol": "COROMANDEL",
-    "cmp": 2065.0,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 2055.0,
-    "last_red_open": 2097.9
-  },
-  {
-    "symbol": "CPCAP",
-    "cmp": 140.0,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 136.35,
-    "last_red_open": 145.5
-  },
-  {
-    "symbol": "CROWN",
-    "cmp": 88.46,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 90.0,
-    "last_red_open": 91.0
-  },
-  {
-    "symbol": "CSBBANK",
-    "cmp": 264.55,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 292.45,
-    "last_red_open": 276.9
-  },
-  {
-    "symbol": "CYBERMEDIA",
-    "cmp": 16.44,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 16.61,
-    "last_red_open": 18.0
-  },
-  {
-    "symbol": "DALBHARAT",
-    "cmp": 1312.8,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 1399.0,
-    "last_red_open": 1358.6
+    "last_green_open": 25.7,
+    "last_red_open": 25.1
   },
   {
     "symbol": "DANGEE",
-    "cmp": 2.76,
+    "cmp": 2.64,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 2.8,
-    "last_red_open": 2.86
+    "last_red_open": 2.77
   },
   {
-    "symbol": "DATAPATTNS",
-    "cmp": 5190.7,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 5028.0,
-    "last_red_open": 4675.0
+    "symbol": "DBCORP",
+    "cmp": 137.48,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 138.25,
+    "last_red_open": 140.14
   },
   {
     "symbol": "DBEIL",
-    "cmp": 5.18,
+    "cmp": 4.92,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 6.0,
-    "last_red_open": 5.33
+    "last_red_open": 5.13
   },
   {
-    "symbol": "DCMSHRIRAM",
-    "cmp": 803.3,
+    "symbol": "DBL",
+    "cmp": 354.15,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 867.0,
-    "last_red_open": 895.7
+    "last_green_open": 369.0,
+    "last_red_open": 368.0
   },
   {
-    "symbol": "DEEPAKNTR",
-    "cmp": 1630.7,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1615.0,
-    "last_red_open": 1631.0
+    "symbol": "DCAL",
+    "cmp": 103.16,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 108.6,
+    "last_red_open": 106.66
+  },
+  {
+    "symbol": "DCI",
+    "cmp": 307.85,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 331.8,
+    "last_red_open": 313.25
+  },
+  {
+    "symbol": "DCM",
+    "cmp": 71.08,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 72.51,
+    "last_red_open": 72.5
   },
   {
     "symbol": "DEEPINDS",
-    "cmp": 606.8,
+    "cmp": 592.1,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 636.0,
-    "last_red_open": 614.25
+    "last_red_open": 610.0
   },
   {
-    "symbol": "DEVIT",
-    "cmp": 16.0,
+    "symbol": "DELTAMAGNT",
+    "cmp": 45.99,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 18.25,
-    "last_red_open": 16.89
+    "last_green_open": 46.0,
+    "last_red_open": 46.5
   },
   {
-    "symbol": "DHARMAJ",
-    "cmp": 271.15,
+    "symbol": "DEN",
+    "cmp": 23.17,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 23.57,
+    "last_red_open": 23.43
+  },
+  {
+    "symbol": "DENTA",
+    "cmp": 212.86,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 224.0,
+    "last_red_open": 219.0
+  },
+  {
+    "symbol": "DGCONTENT",
+    "cmp": 18.91,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 19.1,
+    "last_red_open": 19.5
+  },
+  {
+    "symbol": "DIFFNKG",
+    "cmp": 488.15,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 260.0,
-    "last_red_open": 263.7
+    "last_green_open": 476.05,
+    "last_red_open": 484.95
   },
   {
-    "symbol": "DICIND",
-    "cmp": 459.25,
+    "symbol": "DNAMEDIA",
+    "cmp": 1.85,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 472.0,
-    "last_red_open": 484.0
+    "last_green_open": 1.88,
+    "last_red_open": 1.94
   },
   {
-    "symbol": "DIGITIDE",
-    "cmp": 56.72,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 55.07,
-    "last_red_open": 55.8
-  },
-  {
-    "symbol": "DJML",
-    "cmp": 79.42,
+    "symbol": "DODLA",
+    "cmp": 1090.0,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 76.84,
-    "last_red_open": 77.65
-  },
-  {
-    "symbol": "DMCC",
-    "cmp": 215.33,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 226.0,
-    "last_red_open": 230.06
+    "last_green_open": 1020.3,
+    "last_red_open": 1018.0
   },
   {
     "symbol": "DOLLAR",
-    "cmp": 237.65,
+    "cmp": 233.7,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 243.0,
-    "last_red_open": 248.05
+    "last_red_open": 238.4
   },
   {
-    "symbol": "DOMS",
-    "cmp": 2484.3,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 2353.7,
-    "last_red_open": 2382.0
-  },
-  {
-    "symbol": "DSSL",
-    "cmp": 1154.4,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1216.2,
-    "last_red_open": 1159.5
-  },
-  {
-    "symbol": "DUCON",
-    "cmp": 1.26,
+    "symbol": "DOLPHIN",
+    "cmp": 522.35,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1.28,
-    "last_red_open": 1.25
+    "last_green_open": 547.15,
+    "last_red_open": 551.0
   },
   {
-    "symbol": "EICHERMOT",
-    "cmp": 8363.0,
+    "symbol": "DREAMFOLKS",
+    "cmp": 55.12,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 56.12,
+    "last_red_open": 56.04
+  },
+  {
+    "symbol": "DREDGECORP",
+    "cmp": 710.35,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 740.0,
+    "last_red_open": 755.0
+  },
+  {
+    "symbol": "DYNAMATECH",
+    "cmp": 15100.0,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 8300.0,
-    "last_red_open": 8400.0
+    "last_green_open": 14975.0,
+    "last_red_open": 14963.0
+  },
+  {
+    "symbol": "DYNPRO",
+    "cmp": 204.03,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 226.98,
+    "last_red_open": 209.0
+  },
+  {
+    "symbol": "ECLERX",
+    "cmp": 1659.3,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 1576.7,
+    "last_red_open": 1543.0
+  },
+  {
+    "symbol": "EIEL",
+    "cmp": 154.55,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 168.96,
+    "last_red_open": 161.05
+  },
+  {
+    "symbol": "EIFFL",
+    "cmp": 216.39,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 230.3,
+    "last_red_open": 220.9
   },
   {
     "symbol": "ELECTCAST",
-    "cmp": 59.53,
+    "cmp": 56.68,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 60.5,
-    "last_red_open": 60.98
+    "last_red_open": 59.2
   },
   {
-    "symbol": "ELECTHERM",
-    "cmp": 525.9,
+    "symbol": "ELLEN",
+    "cmp": 245.95,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 639.75,
-    "last_red_open": 580.0
+    "last_green_open": 264.1,
+    "last_red_open": 254.0
   },
   {
-    "symbol": "EMSLIMITED",
-    "cmp": 262.3,
+    "symbol": "EMMBI",
+    "cmp": 68.43,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 290.65,
-    "last_red_open": 285.55
+    "last_green_open": 70.15,
+    "last_red_open": 69.42
   },
   {
-    "symbol": "ENGINERSIN",
-    "cmp": 325.65,
+    "symbol": "EPL",
+    "cmp": 203.58,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 210.0,
+    "last_red_open": 212.05
+  },
+  {
+    "symbol": "ERIS",
+    "cmp": 1332.8,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 300.0,
-    "last_red_open": 301.3
-  },
-  {
-    "symbol": "ENIL",
-    "cmp": 70.13,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 71.1,
-    "last_red_open": 73.0
+    "last_green_open": 1299.0,
+    "last_red_open": 1313.0
   },
   {
     "symbol": "ESSARSHPNG",
@@ -1117,127 +1337,217 @@
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 14.99,
-    "last_red_open": 15.18
+    "last_red_open": 14.7
   },
   {
-    "symbol": "ESSENTIA",
-    "cmp": 0.82,
+    "symbol": "ESTER",
+    "cmp": 75.75,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 0.89,
-    "last_red_open": 0.86
+    "last_green_open": 82.5,
+    "last_red_open": 79.65
   },
   {
-    "symbol": "EUREKAFORB",
-    "cmp": 403.5,
+    "symbol": "ETERNAL",
+    "cmp": 410.5,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 397.7,
-    "last_red_open": 403.45
-  },
-  {
-    "symbol": "EVEREADY",
-    "cmp": 304.85,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 310.05,
-    "last_red_open": 308.2
+    "last_green_open": 408.0,
+    "last_red_open": 400.0
   },
   {
     "symbol": "EVERESTIND",
-    "cmp": 345.2,
+    "cmp": 331.95,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 371.55,
-    "last_red_open": 379.95
+    "last_red_open": 349.0
   },
   {
-    "symbol": "FAZE3Q",
-    "cmp": 678.85,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 617.4,
-    "last_red_open": 637.95
-  },
-  {
-    "symbol": "FEDERALBNK",
-    "cmp": 336.8,
+    "symbol": "EXCELSOFT",
+    "cmp": 68.35,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 345.5,
-    "last_red_open": 346.5
+    "last_green_open": 71.76,
+    "last_red_open": 70.55
+  },
+  {
+    "symbol": "EXXARO",
+    "cmp": 5.1,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 5.51,
+    "last_red_open": 5.8
+  },
+  {
+    "symbol": "FCL",
+    "cmp": 45.59,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 47.94,
+    "last_red_open": 49.41
+  },
+  {
+    "symbol": "FCSSOFT",
+    "cmp": 1.25,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1.29,
+    "last_red_open": 1.29
+  },
+  {
+    "symbol": "FEL",
+    "cmp": 0.29,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 0.36,
+    "last_red_open": 0.31
+  },
+  {
+    "symbol": "FINCABLES",
+    "cmp": 1019.8,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1193.0,
+    "last_red_open": 1053.9
+  },
+  {
+    "symbol": "FINKURVE",
+    "cmp": 53.69,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 60.0,
+    "last_red_open": 59.45
+  },
+  {
+    "symbol": "FINOPB",
+    "cmp": 108.06,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 109.1,
+    "last_red_open": 112.1
   },
   {
     "symbol": "FINPIPE",
-    "cmp": 134.96,
+    "cmp": 132.07,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 138.55,
-    "last_red_open": 138.71
+    "last_red_open": 134.96
   },
   {
-    "symbol": "FIVESTAR",
-    "cmp": 339.45,
+    "symbol": "FLAIR",
+    "cmp": 221.55,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 353.0,
-    "last_red_open": 360.65
+    "last_green_open": 229.5,
+    "last_red_open": 224.9
   },
   {
-    "symbol": "FLUOROCHEM",
-    "cmp": 5543.9,
+    "symbol": "FMGOETZE",
+    "cmp": 396.25,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 406.0,
+    "last_red_open": 405.55
+  },
+  {
+    "symbol": "FORCEMOT",
+    "cmp": 26720.0,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 5492.0,
-    "last_red_open": 5579.0
+    "last_green_open": 26050.0,
+    "last_red_open": 25635.0
+  },
+  {
+    "symbol": "GANESHBE",
+    "cmp": 83.54,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 87.78,
+    "last_red_open": 84.62
   },
   {
     "symbol": "GANESHCP",
-    "cmp": 159.56,
+    "cmp": 157.27,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 161.06,
-    "last_red_open": 162.83
+    "last_green_open": 158.16,
+    "last_red_open": 159.02
   },
   {
-    "symbol": "GARFIBRES",
-    "cmp": 693.7,
+    "symbol": "GANESHHOU",
+    "cmp": 586.2,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 722.2,
-    "last_red_open": 721.0
+    "last_green_open": 597.35,
+    "last_red_open": 601.4
   },
   {
-    "symbol": "GARUDA",
-    "cmp": 134.18,
+    "symbol": "GANGESSECU",
+    "cmp": 104.08,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 143.05,
-    "last_red_open": 138.33
+    "last_green_open": 106.01,
+    "last_red_open": 112.01
+  },
+  {
+    "symbol": "GATECH",
+    "cmp": 0.46,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 0.5,
+    "last_red_open": 0.48
+  },
+  {
+    "symbol": "GATECHDVR",
+    "cmp": 0.39,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 0.4,
+    "last_red_open": 0.4
   },
   {
     "symbol": "GAYAHWS",
@@ -1247,2396 +1557,3336 @@
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 1.67,
-    "last_red_open": 1.72
+    "last_red_open": 1.57
   },
   {
-    "symbol": "GEMAROMA",
-    "cmp": 123.35,
+    "symbol": "GENCON",
+    "cmp": 20.66,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 130.0,
-    "last_red_open": 128.5
+    "last_green_open": 23.15,
+    "last_red_open": 23.36
   },
   {
-    "symbol": "GKENERGY",
-    "cmp": 76.21,
+    "symbol": "GENUSPOWER",
+    "cmp": 221.8,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 87.0,
-    "last_red_open": 88.02
+    "last_green_open": 242.95,
+    "last_red_open": 230.1
   },
   {
-    "symbol": "GLOBAL",
-    "cmp": 172.59,
+    "symbol": "GESHIP",
+    "cmp": 1604.2,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 167.9,
-    "last_red_open": 169.63
+    "last_green_open": 1575.2,
+    "last_red_open": 1549.3
+  },
+  {
+    "symbol": "GILLANDERS",
+    "cmp": 85.2,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 87.35,
+    "last_red_open": 85.61
+  },
+  {
+    "symbol": "GIPCL",
+    "cmp": 142.12,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 145.5,
+    "last_red_open": 145.34
+  },
+  {
+    "symbol": "GKSL",
+    "cmp": 126.83,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 128.52,
+    "last_red_open": 129.0
+  },
+  {
+    "symbol": "GLOBAL",
+    "cmp": 177.31,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 172.59,
+    "last_red_open": 176.2
   },
   {
     "symbol": "GLOBALE",
-    "cmp": 9.4,
+    "cmp": 9.22,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 10.41,
-    "last_red_open": 9.9
+    "last_green_open": 9.4,
+    "last_red_open": 9.65
   },
   {
-    "symbol": "GLOBECIVIL",
-    "cmp": 34.87,
+    "symbol": "GLOBALVECT",
+    "cmp": 102.43,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 36.2,
-    "last_red_open": 35.9
+    "last_green_open": 104.99,
+    "last_red_open": 111.63
   },
   {
-    "symbol": "GLOBUSSPR",
-    "cmp": 667.2,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 698.9,
-    "last_red_open": 689.0
+    "symbol": "GMMPFAUDLR",
+    "cmp": 1628.7,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 1546.8,
+    "last_red_open": 1600.0
   },
   {
-    "symbol": "GLOTTIS",
-    "cmp": 46.51,
+    "symbol": "GMRP&UI",
+    "cmp": 85.58,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 49.11,
-    "last_red_open": 48.51
+    "last_green_open": 86.2,
+    "last_red_open": 87.5
   },
   {
-    "symbol": "GOCLCORP",
-    "cmp": 306.3,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 304.55,
-    "last_red_open": 308.7
+    "symbol": "GOPAL",
+    "cmp": 278.2,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 272.2,
+    "last_red_open": 273.9
   },
   {
-    "symbol": "GODFRYPHLP",
-    "cmp": 1629.9,
+    "symbol": "GRINDWELL",
+    "cmp": 1708.8,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1668.9,
-    "last_red_open": 1704.6
+    "last_green_open": 1742.0,
+    "last_red_open": 1752.7
   },
   {
-    "symbol": "GREENPOWER",
-    "cmp": 7.85,
+    "symbol": "GSFC",
+    "cmp": 130.08,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 8.36,
-    "last_red_open": 8.05
-  },
-  {
-    "symbol": "GRWRHITECH",
-    "cmp": 6892.0,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 7155.0,
-    "last_red_open": 7174.5
+    "last_green_open": 132.09,
+    "last_red_open": 132.0
   },
   {
     "symbol": "GSLSU",
-    "cmp": 20.87,
+    "cmp": 19.53,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 20.95,
-    "last_red_open": 21.79
+    "last_green_open": 20.71,
+    "last_red_open": 20.5
+  },
+  {
+    "symbol": "GTLINFRA",
+    "cmp": 0.98,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1.01,
+    "last_red_open": 1.0
+  },
+  {
+    "symbol": "GUFICBIO",
+    "cmp": 406.45,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 410.1,
+    "last_red_open": 411.45
+  },
+  {
+    "symbol": "GUJTHEM",
+    "cmp": 324.35,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 344.0,
+    "last_red_open": 340.0
   },
   {
     "symbol": "GULPOLY",
-    "cmp": 140.88,
+    "cmp": 139.35,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 144.58,
-    "last_red_open": 145.55
+    "last_red_open": 140.3
   },
   {
-    "symbol": "GVPIL",
-    "cmp": 484.35,
+    "symbol": "GVKPIL",
+    "cmp": 1.8,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 576.65,
-    "last_red_open": 516.05
+    "last_green_open": 1.98,
+    "last_red_open": 1.84
   },
   {
     "symbol": "GVPTECH",
-    "cmp": 5.8,
+    "cmp": 5.48,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 5.83,
-    "last_red_open": 5.98
+    "last_green_open": 5.75,
+    "last_red_open": 5.83
   },
   {
-    "symbol": "HAL",
-    "cmp": 5762.5,
+    "symbol": "GVT&D",
+    "cmp": 4115.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 4245.0,
+    "last_red_open": 4254.0
+  },
+  {
+    "symbol": "HARSHA",
+    "cmp": 501.4,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 5499.0,
-    "last_red_open": 5500.0
+    "last_green_open": 450.0,
+    "last_red_open": 427.0
   },
   {
     "symbol": "HATHWAY",
-    "cmp": 8.85,
+    "cmp": 8.7,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 8.91,
-    "last_red_open": 8.92
-  },
-  {
-    "symbol": "HCC",
-    "cmp": 14.19,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 14.69,
-    "last_red_open": 14.73
-  },
-  {
-    "symbol": "HEIDELBERG",
-    "cmp": 113.68,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 115.42,
-    "last_red_open": 115.94
-  },
-  {
-    "symbol": "HEMIPROP",
-    "cmp": 103.65,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 105.2,
-    "last_red_open": 106.59
+    "last_red_open": 8.85
   },
   {
     "symbol": "HERANBA",
-    "cmp": 128.79,
+    "cmp": 127.27,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 140.04,
-    "last_red_open": 133.5
+    "last_red_open": 127.72
+  },
+  {
+    "symbol": "HESTERBIO",
+    "cmp": 2066.1,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 2073.0,
+    "last_red_open": 2151.9
+  },
+  {
+    "symbol": "HEXT",
+    "cmp": 476.3,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 491.5,
+    "last_red_open": 494.95
+  },
+  {
+    "symbol": "HFCL",
+    "cmp": 173.86,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 178.0,
+    "last_red_open": 176.0
   },
   {
     "symbol": "HGINFRA",
-    "cmp": 360.75,
+    "cmp": 358.15,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 367.0,
-    "last_red_open": 373.0
-  },
-  {
-    "symbol": "HGM",
-    "cmp": 33.71,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 35.75,
-    "last_red_open": 35.7
-  },
-  {
-    "symbol": "HGS",
-    "cmp": 320.5,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 331.0,
-    "last_red_open": 323.0
+    "last_red_open": 362.0
   },
   {
     "symbol": "HIRECT",
-    "cmp": 678.8,
+    "cmp": 640.8,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 683.85,
-    "last_red_open": 700.0
-  },
-  {
-    "symbol": "HITECHGEAR",
-    "cmp": 434.4,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 442.1,
-    "last_red_open": 475.0
+    "last_green_open": 676.9,
+    "last_red_open": 675.9
   },
   {
     "symbol": "HLVLTD",
-    "cmp": 5.35,
+    "cmp": 5.23,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 6.24,
-    "last_red_open": 5.24
+    "last_green_open": 5.33,
+    "last_red_open": 5.35
   },
   {
-    "symbol": "HUBTOWN",
-    "cmp": 276.83,
+    "symbol": "HONASA",
+    "cmp": 576.35,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 254.0,
-    "last_red_open": 240.99
+    "last_green_open": 559.0,
+    "last_red_open": 573.7
   },
   {
-    "symbol": "ICIL",
-    "cmp": 694.75,
+    "symbol": "HONAUT",
+    "cmp": 28020.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 28360.0,
+    "last_red_open": 28640.0
+  },
+  {
+    "symbol": "HPAL",
+    "cmp": 28.5,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 29.6,
+    "last_red_open": 29.01
+  },
+  {
+    "symbol": "IBULLSLTD",
+    "cmp": 26.05,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 26.53,
+    "last_red_open": 27.49
+  },
+  {
+    "symbol": "IGARASHI",
+    "cmp": 354.2,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 678.9,
-    "last_red_open": 681.5
+    "last_green_open": 328.15,
+    "last_red_open": 324.2
   },
   {
     "symbol": "IGCL",
-    "cmp": 57.16,
+    "cmp": 55.3,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 57.02,
-    "last_red_open": 57.48
-  },
-  {
-    "symbol": "IIFL",
-    "cmp": 458.3,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 526.0,
-    "last_red_open": 534.05
+    "last_red_open": 57.18
   },
   {
     "symbol": "IKS",
-    "cmp": 1518.3,
+    "cmp": 1458.6,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1569.8,
-    "last_red_open": 1554.6
+    "last_green_open": 1488.1,
+    "last_red_open": 1510.6
   },
   {
-    "symbol": "IMAGICAA",
-    "cmp": 35.31,
+    "symbol": "IL&FSENGG",
+    "cmp": 31.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 36.0,
-    "last_red_open": 35.93
+    "last_green_open": 32.15,
+    "last_red_open": 32.5
   },
   {
     "symbol": "IMFA",
-    "cmp": 965.35,
+    "cmp": 952.75,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 974.7,
-    "last_red_open": 971.2
+    "last_green_open": 961.0,
+    "last_red_open": 970.0
   },
   {
-    "symbol": "INDIAGLYCO",
-    "cmp": 247.65,
+    "symbol": "INCREDIBLE",
+    "cmp": 27.45,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 272.0,
-    "last_red_open": 254.5
+    "last_green_open": 28.98,
+    "last_red_open": 28.03
   },
   {
-    "symbol": "INDOTECH",
-    "cmp": 2029.6,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 2149.1,
-    "last_red_open": 2171.0
+    "symbol": "INDGN",
+    "cmp": 724.65,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 713.0,
+    "last_red_open": 713.8
   },
   {
-    "symbol": "INDOWIND",
-    "cmp": 7.77,
+    "symbol": "INDIAMART",
+    "cmp": 1434.3,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 8.14,
-    "last_red_open": 7.85
+    "last_green_open": 1475.7,
+    "last_red_open": 1472.5
+  },
+  {
+    "symbol": "INDIASHLTR",
+    "cmp": 570.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 570.05,
+    "last_red_open": 592.65
+  },
+  {
+    "symbol": "INDSWFTLAB",
+    "cmp": 302.15,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 336.7,
+    "last_red_open": 325.2
   },
   {
     "symbol": "INDTERRAIN",
-    "cmp": 26.2,
+    "cmp": 25.3,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 26.74,
-    "last_red_open": 27.24
+    "last_green_open": 25.93,
+    "last_red_open": 26.25
   },
   {
-    "symbol": "INDUSINDBK",
-    "cmp": 995.65,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 981.0,
-    "last_red_open": 998.5
+    "symbol": "INFOMEDIA",
+    "cmp": 4.93,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 4.96,
+    "last_red_open": 5.07
   },
   {
     "symbol": "INOXINDIA",
-    "cmp": 2683.4,
+    "cmp": 2727.6,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 2384.3,
+    "last_green_open": 2674.0,
     "last_red_open": 2370.0
   },
   {
-    "symbol": "INOXWIND",
-    "cmp": 48.35,
+    "symbol": "INVENTURE",
+    "cmp": 0.83,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 49.36,
-    "last_red_open": 49.6
+    "last_green_open": 0.85,
+    "last_red_open": 0.88
   },
   {
-    "symbol": "IOLCP",
-    "cmp": 150.55,
+    "symbol": "IRB",
+    "cmp": 15.82,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 163.0,
-    "last_red_open": 170.94
-  },
-  {
-    "symbol": "IPL",
-    "cmp": 110.07,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 114.7,
-    "last_red_open": 113.81
-  },
-  {
-    "symbol": "IRCTC",
-    "cmp": 433.0,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 439.3,
-    "last_red_open": 439.0
+    "last_green_open": 15.92,
+    "last_red_open": 16.05
   },
   {
     "symbol": "IRMENERGY",
-    "cmp": 224.02,
+    "cmp": 219.86,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 229.5,
-    "last_red_open": 231.07
-  },
-  {
-    "symbol": "ISFT",
-    "cmp": 133.57,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 129.3,
-    "last_red_open": 131.7
-  },
-  {
-    "symbol": "JAGSNPHARM",
-    "cmp": 208.98,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 198.0,
-    "last_red_open": 202.35
-  },
-  {
-    "symbol": "JAICORPLTD",
-    "cmp": 80.21,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 86.35,
-    "last_red_open": 82.8
+    "last_red_open": 225.08
   },
   {
     "symbol": "JAMNAAUTO",
-    "cmp": 119.09,
+    "cmp": 115.35,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 122.0,
-    "last_red_open": 122.98
+    "last_red_open": 119.06
   },
   {
     "symbol": "JAYBARMARU",
-    "cmp": 110.11,
+    "cmp": 109.03,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 133.48,
-    "last_red_open": 118.6
-  },
-  {
-    "symbol": "JAYKAY",
-    "cmp": 220.77,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 203.0,
-    "last_red_open": 221.7
-  },
-  {
-    "symbol": "JAYNECOIND",
-    "cmp": 95.49,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 94.3,
-    "last_red_open": 94.5
+    "last_red_open": 110.49
   },
   {
     "symbol": "JAYSREETEA",
-    "cmp": 73.97,
+    "cmp": 72.84,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 74.41,
-    "last_red_open": 75.13
+    "last_red_open": 74.01
   },
   {
-    "symbol": "JETFREIGHT",
-    "cmp": 16.77,
+    "symbol": "JBMA",
+    "cmp": 492.45,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 462.0,
+    "last_red_open": 426.0
+  },
+  {
+    "symbol": "JHS",
+    "cmp": 7.1,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 16.98,
-    "last_red_open": 16.85
+    "last_green_open": 7.24,
+    "last_red_open": 7.47
   },
   {
-    "symbol": "JINDRILL",
-    "cmp": 491.6,
+    "symbol": "JISLDVREQS",
+    "cmp": 16.44,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 494.95,
-    "last_red_open": 500.0
+    "last_green_open": 17.46,
+    "last_red_open": 16.63
   },
   {
     "symbol": "JISLJALEQS",
-    "cmp": 24.11,
+    "cmp": 23.94,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 26.05,
-    "last_red_open": 27.0
+    "last_red_open": 24.05
   },
   {
-    "symbol": "JKLAKSHMI",
-    "cmp": 549.8,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 546.7,
-    "last_red_open": 543.9
-  },
-  {
-    "symbol": "JOCIL",
-    "cmp": 126.8,
+    "symbol": "JKPAPER",
+    "cmp": 349.15,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 131.0,
-    "last_red_open": 132.0
+    "last_green_open": 349.35,
+    "last_red_open": 352.4
   },
   {
     "symbol": "JSFB",
-    "cmp": 361.15,
+    "cmp": 356.9,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 388.05,
-    "last_red_open": 380.0
+    "last_red_open": 361.6
   },
   {
-    "symbol": "JTLIND",
-    "cmp": 67.48,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 72.5,
-    "last_red_open": 68.3
-  },
-  {
-    "symbol": "JUBLPHARMA",
-    "cmp": 1165.3,
+    "symbol": "JYOTHYLAB",
+    "cmp": 208.05,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 1115.85,
-    "last_red_open": 1129.0
+    "last_green_open": 203.69,
+    "last_red_open": 205.85
   },
   {
-    "symbol": "JYOTICNC",
-    "cmp": 1163.2,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1132.2,
-    "last_red_open": 1156.9
-  },
-  {
-    "symbol": "JYOTISTRUC",
-    "cmp": 9.62,
+    "symbol": "KAKATCEM",
+    "cmp": 90.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 11.72,
-    "last_red_open": 10.35
+    "last_green_open": 92.0,
+    "last_red_open": 93.0
   },
   {
-    "symbol": "KERNEX",
-    "cmp": 1387.1,
+    "symbol": "KAMATHOTEL",
+    "cmp": 205.52,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1513.0,
-    "last_red_open": 1445.0
+    "last_green_open": 210.36,
+    "last_red_open": 207.06
+  },
+  {
+    "symbol": "KAMDHENU",
+    "cmp": 36.34,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 38.37,
+    "last_red_open": 37.5
+  },
+  {
+    "symbol": "KANPRPLA",
+    "cmp": 211.84,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 218.43,
+    "last_red_open": 210.65
+  },
+  {
+    "symbol": "KEI",
+    "cmp": 3568.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 3648.5,
+    "last_red_open": 3698.0
+  },
+  {
+    "symbol": "KEYFINSERV",
+    "cmp": 198.83,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 200.55,
+    "last_red_open": 214.0
+  },
+  {
+    "symbol": "KICL",
+    "cmp": 4242.6,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 4375.1,
+    "last_red_open": 4370.9
+  },
+  {
+    "symbol": "KILITCH",
+    "cmp": 190.68,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 201.72,
+    "last_red_open": 195.6
   },
   {
     "symbol": "KIRLPNU",
-    "cmp": 737.85,
+    "cmp": 753.65,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 682.0,
-    "last_red_open": 685.45
+    "last_green_open": 738.0,
+    "last_red_open": 752.2
   },
   {
-    "symbol": "KPEL",
-    "cmp": 154.95,
+    "symbol": "KKCL",
+    "cmp": 374.1,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 158.5,
-    "last_red_open": 162.0
+    "last_green_open": 378.0,
+    "last_red_open": 381.55
   },
   {
-    "symbol": "KPITTECH",
-    "cmp": 561.75,
+    "symbol": "KOTHARIPRO",
+    "cmp": 55.66,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 56.21,
+    "last_red_open": 56.05
+  },
+  {
+    "symbol": "KREBSBIO",
+    "cmp": 55.85,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 56.9,
+    "last_red_open": 57.15
+  },
+  {
+    "symbol": "KRITIKA",
+    "cmp": 4.34,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 4.43,
+    "last_red_open": 4.44
+  },
+  {
+    "symbol": "KRITINUT",
+    "cmp": 62.5,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 63.34,
+    "last_red_open": 64.13
+  },
+  {
+    "symbol": "KSCL",
+    "cmp": 755.6,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 536.15,
-    "last_red_open": 546.7
+    "last_green_open": 694.05,
+    "last_red_open": 700.0
   },
   {
-    "symbol": "KRIDHANINF",
-    "cmp": 1.87,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 1.92,
-    "last_red_open": 1.9
-  },
-  {
-    "symbol": "KROSS",
-    "cmp": 241.35,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 258.9,
-    "last_red_open": 260.0
+    "symbol": "KSHINTL",
+    "cmp": 1134.3,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 1055.0,
+    "last_red_open": 1108.8
   },
   {
     "symbol": "LATTEYS",
-    "cmp": 14.66,
+    "cmp": 14.35,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 17.0,
-    "last_red_open": 16.01
-  },
-  {
-    "symbol": "LAXMIINDIA",
-    "cmp": 88.06,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 90.0,
-    "last_red_open": 92.0
+    "last_red_open": 14.66
   },
   {
     "symbol": "LEXUS",
-    "cmp": 9.35,
+    "cmp": 7.53,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 10.1,
-    "last_red_open": 10.34
+    "last_red_open": 9.49
   },
   {
-    "symbol": "LINC",
-    "cmp": 81.36,
+    "symbol": "LIBAS",
+    "cmp": 9.24,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 83.1,
-    "last_red_open": 83.19
+    "last_green_open": 9.95,
+    "last_red_open": 10.05
   },
   {
-    "symbol": "LOVABLE",
-    "cmp": 63.5,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 63.18,
-    "last_red_open": 64.48
-  },
-  {
-    "symbol": "LTTS",
-    "cmp": 4508.6,
+    "symbol": "LINCOLN",
+    "cmp": 619.3,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 4452.0,
-    "last_red_open": 4454.0
+    "last_green_open": 575.2,
+    "last_red_open": 572.0
   },
   {
-    "symbol": "MAGNUM",
-    "cmp": 17.52,
+    "symbol": "LLOYDSENT",
+    "cmp": 53.27,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 18.67,
-    "last_red_open": 18.38
+    "last_green_open": 54.8,
+    "last_red_open": 53.79
   },
   {
-    "symbol": "MAHASTEEL",
-    "cmp": 1156.3,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 1200.0,
-    "last_red_open": 1225.0
-  },
-  {
-    "symbol": "MAHLIFE",
-    "cmp": 289.95,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 290.65,
-    "last_red_open": 293.0
-  },
-  {
-    "symbol": "MAHLOG",
-    "cmp": 340.55,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 353.3,
-    "last_red_open": 353.5
-  },
-  {
-    "symbol": "MANAKSTEEL",
-    "cmp": 188.84,
+    "symbol": "LOYALTEX",
+    "cmp": 230.78,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 163.0,
-    "last_red_open": 171.0
+    "last_green_open": 216.6,
+    "last_red_open": 229.0
   },
   {
-    "symbol": "MANBA",
-    "cmp": 129.37,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 129.51,
-    "last_red_open": 132.42
-  },
-  {
-    "symbol": "MANCREDIT",
-    "cmp": 292.3,
+    "symbol": "LUMAXIND",
+    "cmp": 5676.5,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 305.95,
-    "last_red_open": 287.5
+    "last_green_open": 5287.0,
+    "last_red_open": 5384.0
   },
   {
-    "symbol": "MANGALAM",
-    "cmp": 25.92,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 26.19,
-    "last_red_open": 26.69
-  },
-  {
-    "symbol": "MAPMYINDIA",
-    "cmp": 778.85,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 773.1,
-    "last_red_open": 747.95
-  },
-  {
-    "symbol": "MARICO",
-    "cmp": 950.0,
+    "symbol": "LUMAXTECH",
+    "cmp": 2580.5,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 955.0,
-    "last_red_open": 951.35
+    "last_green_open": 2462.0,
+    "last_red_open": 2487.9
   },
   {
-    "symbol": "MASTEK",
-    "cmp": 1569.0,
+    "symbol": "LXCHEM",
+    "cmp": 138.54,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 146.59,
+    "last_red_open": 146.25
+  },
+  {
+    "symbol": "LYKALABS",
+    "cmp": 72.71,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 74.91,
+    "last_red_open": 75.5
+  },
+  {
+    "symbol": "MAANALU",
+    "cmp": 85.81,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 87.15,
+    "last_red_open": 90.48
+  },
+  {
+    "symbol": "MADHUCON",
+    "cmp": 5.33,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 1582.1,
-    "last_red_open": 1586.6
+    "last_green_open": 4.7,
+    "last_red_open": 4.85
+  },
+  {
+    "symbol": "MAHEPC",
+    "cmp": 93.75,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 95.11,
+    "last_red_open": 94.01
+  },
+  {
+    "symbol": "MANKIND",
+    "cmp": 2840.0,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 2816.8,
+    "last_red_open": 2795.0
+  },
+  {
+    "symbol": "MANUGRAPH",
+    "cmp": 11.95,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 12.58,
+    "last_red_open": 12.4
+  },
+  {
+    "symbol": "MARALOVER",
+    "cmp": 52.9,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 53.5,
+    "last_red_open": 53.99
   },
   {
     "symbol": "MAZDA",
-    "cmp": 275.25,
+    "cmp": 271.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 277.5,
-    "last_red_open": 284.4
-  },
-  {
-    "symbol": "MBEL",
-    "cmp": 288.75,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 285.0,
-    "last_red_open": 290.0
+    "last_green_open": 273.5,
+    "last_red_open": 275.5
   },
   {
     "symbol": "MCLEODRUSS",
-    "cmp": 36.71,
+    "cmp": 33.62,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 38.55,
-    "last_red_open": 37.5
+    "last_red_open": 36.9
   },
   {
-    "symbol": "MEDANTA",
-    "cmp": 1564.8,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1501.0,
-    "last_red_open": 1522.0
+    "symbol": "MCLOUD",
+    "cmp": 22.16,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 23.04,
+    "last_red_open": 23.01
   },
   {
-    "symbol": "MEDIASSIST",
-    "cmp": 247.2,
+    "symbol": "MEDICAMEQ",
+    "cmp": 240.05,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 247.0,
-    "last_red_open": 249.4
+    "last_red_open": 246.0
   },
   {
-    "symbol": "MINDACORP",
-    "cmp": 820.1,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 786.85,
-    "last_red_open": 803.85
+    "symbol": "MEIL",
+    "cmp": 215.9,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 241.0,
+    "last_red_open": 221.75
+  },
+  {
+    "symbol": "MICEL",
+    "cmp": 31.12,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 33.47,
+    "last_red_open": 33.0
+  },
+  {
+    "symbol": "MINDTECK",
+    "cmp": 118.7,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 126.79,
+    "last_red_open": 126.33
+  },
+  {
+    "symbol": "MITCON",
+    "cmp": 69.91,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 76.45,
+    "last_red_open": 72.08
+  },
+  {
+    "symbol": "MMTC",
+    "cmp": 48.31,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 51.32,
+    "last_red_open": 49.5
   },
   {
     "symbol": "MODINATUR",
-    "cmp": 299.0,
+    "cmp": 291.25,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 312.45,
-    "last_red_open": 301.15
+    "last_red_open": 299.9
+  },
+  {
+    "symbol": "MODISONLTD",
+    "cmp": 266.35,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 286.4,
+    "last_red_open": 288.0
   },
   {
     "symbol": "MOHITIND",
-    "cmp": 17.66,
+    "cmp": 17.54,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 18.7,
-    "last_red_open": 18.7
+    "last_red_open": 18.49
   },
   {
-    "symbol": "MOLDTECH",
-    "cmp": 72.39,
+    "symbol": "MOKSH",
+    "cmp": 7.88,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 74.1,
-    "last_red_open": 76.59
+    "last_green_open": 8.02,
+    "last_red_open": 8.07
   },
   {
-    "symbol": "MONARCH",
-    "cmp": 308.6,
+    "symbol": "MOL",
+    "cmp": 48.94,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 315.15,
-    "last_red_open": 317.7
+    "last_green_open": 50.5,
+    "last_red_open": 49.65
+  },
+  {
+    "symbol": "MONEYBOXX",
+    "cmp": 36.4,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 39.99,
+    "last_red_open": 36.79
   },
   {
     "symbol": "MONTECARLO",
-    "cmp": 452.25,
+    "cmp": 452.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 472.0,
-    "last_red_open": 471.95
+    "last_red_open": 452.25
   },
   {
-    "symbol": "MOTILALOFS",
-    "cmp": 1309.0,
+    "symbol": "MTARTECH",
+    "cmp": 7380.0,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 1258.0,
-    "last_red_open": 1300.0
+    "last_green_open": 7299.0,
+    "last_red_open": 7225.0
+  },
+  {
+    "symbol": "MUFTI",
+    "cmp": 69.52,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 72.89,
+    "last_red_open": 72.51
+  },
+  {
+    "symbol": "MUNJALAU",
+    "cmp": 90.44,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 95.2,
+    "last_red_open": 92.97
   },
   {
     "symbol": "MUNJALSHOW",
-    "cmp": 119.55,
+    "cmp": 118.16,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 121.26,
-    "last_red_open": 121.1
+    "last_red_open": 119.55
   },
   {
     "symbol": "MURUDCERA",
-    "cmp": 25.28,
+    "cmp": 24.76,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 26.42,
-    "last_red_open": 25.52
+    "last_red_open": 25.28
   },
   {
-    "symbol": "MUTHOOTCAP",
-    "cmp": 177.17,
+    "symbol": "MVGJL",
+    "cmp": 143.85,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 189.4,
-    "last_red_open": 187.99
+    "last_green_open": 149.81,
+    "last_red_open": 145.05
   },
   {
     "symbol": "NARMADA",
-    "cmp": 9.04,
+    "cmp": 7.84,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 10.4,
-    "last_red_open": 10.19
+    "last_red_open": 9.04
   },
   {
-    "symbol": "NAVINFLUOR",
-    "cmp": 11736.0,
+    "symbol": "NATIONALUM",
+    "cmp": 292.5,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 300.0,
+    "last_red_open": 301.7
+  },
+  {
+    "symbol": "NAVKARURB",
+    "cmp": 0.85,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 0.95,
+    "last_red_open": 0.89
+  },
+  {
+    "symbol": "NAVNETEDUL",
+    "cmp": 127.35,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 11723.0,
-    "last_red_open": 11700.0
+    "last_green_open": 124.36,
+    "last_red_open": 121.2
   },
   {
-    "symbol": "NCC",
-    "cmp": 114.59,
+    "symbol": "NAZARA",
+    "cmp": 368.55,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 117.6,
-    "last_red_open": 117.9
+    "last_green_open": 370.0,
+    "last_red_open": 386.0
   },
   {
-    "symbol": "NILKAMAL",
-    "cmp": 1810.6,
+    "symbol": "NCLIND",
+    "cmp": 159.74,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1824.0,
-    "last_red_open": 1800.0
+    "last_green_open": 168.29,
+    "last_red_open": 164.34
   },
   {
-    "symbol": "NITCO",
-    "cmp": 69.86,
+    "symbol": "NECLIFE",
+    "cmp": 8.37,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 74.0,
-    "last_red_open": 71.0
+    "last_green_open": 8.82,
+    "last_red_open": 8.84
   },
   {
-    "symbol": "NSIL",
-    "cmp": 4933.0,
+    "symbol": "NELCO",
+    "cmp": 677.5,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 4931.5,
-    "last_red_open": 4786.5
+    "last_green_open": 728.0,
+    "last_red_open": 688.95
   },
   {
-    "symbol": "NSLNISP",
-    "cmp": 34.79,
+    "symbol": "NETWORK18",
+    "cmp": 22.87,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 36.51,
-    "last_red_open": 35.42
+    "last_green_open": 23.15,
+    "last_red_open": 23.19
+  },
+  {
+    "symbol": "NEULANDLAB",
+    "cmp": 23865.0,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 22990.0,
+    "last_red_open": 22900.0
+  },
+  {
+    "symbol": "NEWGEN",
+    "cmp": 372.25,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 433.0,
+    "last_red_open": 384.05
+  },
+  {
+    "symbol": "NIBE",
+    "cmp": 1081.6,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1112.4,
+    "last_red_open": 1120.8
+  },
+  {
+    "symbol": "NORTHARC",
+    "cmp": 229.7,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 234.8,
+    "last_red_open": 234.1
+  },
+  {
+    "symbol": "NRAIL",
+    "cmp": 695.8,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 651.6,
+    "last_red_open": 689.0
   },
   {
     "symbol": "NURECA",
-    "cmp": 278.1,
+    "cmp": 271.1,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 304.8,
-    "last_red_open": 302.1
-  },
-  {
-    "symbol": "NYKAA",
-    "cmp": 383.65,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 376.95,
-    "last_red_open": 377.5
-  },
-  {
-    "symbol": "OAL",
-    "cmp": 423.7,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 448.9,
-    "last_red_open": 445.45
+    "last_green_open": 275.25,
+    "last_red_open": 280.9
   },
   {
     "symbol": "OMFREIGHT",
-    "cmp": 123.85,
+    "cmp": 129.66,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 121.05,
-    "last_red_open": 122.5
+    "last_green_open": 123.85,
+    "last_red_open": 124.0
   },
   {
-    "symbol": "ONESOURCE",
-    "cmp": 1352.4,
+    "symbol": "OMINFRAL",
+    "cmp": 64.35,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1400.0,
-    "last_red_open": 1393.7
+    "last_green_open": 65.5,
+    "last_red_open": 67.08
   },
   {
-    "symbol": "ORCHPHARMA",
-    "cmp": 1081.3,
+    "symbol": "ONEPOINT",
+    "cmp": 96.01,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 1077.0,
-    "last_red_open": 1117.75
+    "last_green_open": 93.5,
+    "last_red_open": 93.99
   },
   {
-    "symbol": "ORIENTBELL",
-    "cmp": 328.0,
+    "symbol": "ONMOBILE",
+    "cmp": 46.31,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 355.3,
-    "last_red_open": 351.05
+    "last_green_open": 47.1,
+    "last_red_open": 48.6
   },
   {
-    "symbol": "ORIENTCEM",
-    "cmp": 105.51,
+    "symbol": "ORIENTALTL",
+    "cmp": 3.72,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 116.4,
-    "last_red_open": 111.9
+    "last_green_open": 4.65,
+    "last_red_open": 4.11
+  },
+  {
+    "symbol": "ORIENTCER",
+    "cmp": 33.61,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 35.12,
+    "last_red_open": 34.65
+  },
+  {
+    "symbol": "ORKLAINDIA",
+    "cmp": 563.6,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 549.0,
+    "last_red_open": 555.95
   },
   {
     "symbol": "OSWALAGRO",
-    "cmp": 28.07,
+    "cmp": 27.21,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 29.63,
-    "last_red_open": 29.0
+    "last_red_open": 28.0
   },
   {
-    "symbol": "PALREDTEC",
-    "cmp": 34.09,
+    "symbol": "OSWALSEEDS",
+    "cmp": 10.38,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 37.01,
-    "last_red_open": 39.91
+    "last_green_open": 10.55,
+    "last_red_open": 10.61
   },
   {
-    "symbol": "PAR",
-    "cmp": 102.86,
+    "symbol": "PAGEIND",
+    "cmp": 29600.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 110.11,
-    "last_red_open": 110.95
+    "last_green_open": 31295.0,
+    "last_red_open": 30145.0
   },
   {
-    "symbol": "PARAGMILK",
-    "cmp": 379.05,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 370.0,
-    "last_red_open": 370.4
-  },
-  {
-    "symbol": "PARASPETRO",
-    "cmp": 1.81,
+    "symbol": "PAKKA",
+    "cmp": 68.45,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1.88,
-    "last_red_open": 1.94
+    "last_green_open": 71.5,
+    "last_red_open": 71.11
+  },
+  {
+    "symbol": "PANAMAPET",
+    "cmp": 432.15,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 453.0,
+    "last_red_open": 438.1
+  },
+  {
+    "symbol": "PANSARI",
+    "cmp": 240.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 265.0,
+    "last_red_open": 273.95
+  },
+  {
+    "symbol": "PASHUPATI",
+    "cmp": 14.53,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 34.0,
+    "last_red_open": null
   },
   {
     "symbol": "PASUPTAC",
-    "cmp": 59.36,
+    "cmp": 59.14,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 66.59,
-    "last_red_open": 62.38
+    "last_red_open": 59.36
   },
   {
     "symbol": "PATANJALI",
-    "cmp": 306.0,
+    "cmp": 296.6,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 349.0,
-    "last_red_open": 339.9
+    "last_green_open": 300.0,
+    "last_red_open": 306.0
   },
   {
-    "symbol": "PDMJEPAPER",
-    "cmp": 74.4,
+    "symbol": "PATINTLOG",
+    "cmp": 10.74,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 83.32,
-    "last_red_open": 79.91
+    "last_green_open": 11.27,
+    "last_red_open": 11.48
   },
   {
-    "symbol": "PEARLPOLY",
-    "cmp": 13.18,
+    "symbol": "PFIZER",
+    "cmp": 3645.5,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 14.18,
-    "last_red_open": 13.96
+    "last_green_open": 3788.8,
+    "last_red_open": 3704.8
   },
   {
-    "symbol": "PGHH",
-    "cmp": 6660.0,
+    "symbol": "PFS",
+    "cmp": 23.49,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 6777.5,
-    "last_red_open": 6890.0
+    "last_green_open": 23.5,
+    "last_red_open": 23.55
   },
   {
-    "symbol": "PGIL",
-    "cmp": 1760.8,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1580.0,
-    "last_red_open": 1620.0
+    "symbol": "PLASTIBLEN",
+    "cmp": 159.36,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 159.6,
+    "last_red_open": 162.27
   },
   {
     "symbol": "PLATIND",
-    "cmp": 195.92,
+    "cmp": 192.79,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 201.11,
-    "last_red_open": 198.09
+    "last_red_open": 196.6
   },
   {
     "symbol": "PLAZACABLE",
-    "cmp": 45.93,
+    "cmp": 42.95,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 47.3,
-    "last_red_open": 47.74
+    "last_red_open": 46.38
   },
   {
     "symbol": "PNBGILTS",
-    "cmp": 89.35,
+    "cmp": 88.9,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 84.0,
-    "last_red_open": 84.0
+    "last_green_open": 88.0,
+    "last_red_open": 88.8
   },
   {
     "symbol": "PNC",
-    "cmp": 14.88,
+    "cmp": 14.56,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 15.63,
-    "last_red_open": 16.1
+    "last_red_open": 14.7
   },
   {
-    "symbol": "POONAWALLA",
-    "cmp": 537.7,
+    "symbol": "PODDARMENT",
+    "cmp": 213.51,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 240.77,
+    "last_red_open": 216.0
+  },
+  {
+    "symbol": "POLYCAB",
+    "cmp": 7145.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 7415.0,
+    "last_red_open": 7350.0
+  },
+  {
+    "symbol": "POLYMED",
+    "cmp": 2001.3,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 523.25,
-    "last_red_open": 525.0
+    "last_green_open": 1870.1,
+    "last_red_open": 1590.9
+  },
+  {
+    "symbol": "PONNIERODE",
+    "cmp": 317.25,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 317.65,
+    "last_red_open": 322.0
+  },
+  {
+    "symbol": "POONAWALLA",
+    "cmp": 541.15,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 540.0,
+    "last_red_open": 537.7
   },
   {
     "symbol": "PPL",
-    "cmp": 195.42,
+    "cmp": 191.58,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 207.5,
-    "last_red_open": 204.22
+    "last_red_open": 193.17
   },
   {
-    "symbol": "PPLPHARMA",
-    "cmp": 269.74,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 265.0,
-    "last_red_open": 272.76
-  },
-  {
-    "symbol": "PRAJIND",
-    "cmp": 229.61,
+    "symbol": "PRABHA",
+    "cmp": 162.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 236.65,
-    "last_red_open": 240.45
+    "last_green_open": 168.38,
+    "last_red_open": 168.66
   },
   {
-    "symbol": "PRIMO",
-    "cmp": 17.33,
+    "symbol": "PRECWIRE",
+    "cmp": 366.85,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 19.02,
-    "last_red_open": 18.02
+    "last_green_open": 378.0,
+    "last_red_open": 373.0
   },
   {
-    "symbol": "PRINCEPIPE",
-    "cmp": 252.2,
+    "symbol": "PRICOLLTD",
+    "cmp": 605.9,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 270.6,
-    "last_red_open": 257.2
+    "last_green_open": 627.4,
+    "last_red_open": 630.7
   },
   {
-    "symbol": "PRIVISCL",
-    "cmp": 4181.2,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 3872.0,
-    "last_red_open": 3936.2
-  },
-  {
-    "symbol": "PUNJABCHEM",
-    "cmp": 723.05,
+    "symbol": "PRITI",
+    "cmp": 23.3,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 730.0,
-    "last_red_open": 754.1
+    "last_green_open": 25.01,
+    "last_red_open": 25.5
   },
   {
-    "symbol": "PVP",
-    "cmp": 36.2,
+    "symbol": "PRITIKAUTO",
+    "cmp": 13.59,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 40.2,
-    "last_red_open": 39.63
+    "last_green_open": 14.05,
+    "last_red_open": 13.99
+  },
+  {
+    "symbol": "PTC",
+    "cmp": 132.08,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 132.47,
+    "last_red_open": 133.62
+  },
+  {
+    "symbol": "PVSL",
+    "cmp": 81.91,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 82.51,
+    "last_red_open": 82.95
   },
   {
     "symbol": "PWL",
-    "cmp": 145.09,
+    "cmp": 147.57,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 139.7,
-    "last_red_open": 144.5
+    "last_green_open": 142.0,
+    "last_red_open": 144.75
+  },
+  {
+    "symbol": "RADAAN",
+    "cmp": 2.21,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 2.37,
+    "last_red_open": 2.34
   },
   {
     "symbol": "RADHIKAJWE",
-    "cmp": 56.55,
+    "cmp": 55.79,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 56.27,
-    "last_red_open": 56.51
+    "last_red_open": 57.38
+  },
+  {
+    "symbol": "RADIANTCMS",
+    "cmp": 30.27,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 30.7,
+    "last_red_open": 31.32
+  },
+  {
+    "symbol": "RADIOCITY",
+    "cmp": 6.19,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 5.9,
+    "last_red_open": 5.99
+  },
+  {
+    "symbol": "RAJMET",
+    "cmp": 2.57,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 2.61,
+    "last_red_open": 2.69
+  },
+  {
+    "symbol": "RAMCOCEM",
+    "cmp": 715.3,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 784.05,
+    "last_red_open": 740.35
+  },
+  {
+    "symbol": "RAMRAT",
+    "cmp": 425.35,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 440.0,
+    "last_red_open": 440.6
+  },
+  {
+    "symbol": "RATEGAIN",
+    "cmp": 501.65,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 628.25,
+    "last_red_open": 543.95
   },
   {
     "symbol": "RATNAMANI",
-    "cmp": 2179.8,
+    "cmp": 2136.2,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 2211.0,
-    "last_red_open": 2218.5
+    "last_red_open": 2179.8
   },
   {
-    "symbol": "RBLBANK",
-    "cmp": 408.45,
+    "symbol": "REGENCERAM",
+    "cmp": 27.57,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 28.31,
+    "last_red_open": 28.8
+  },
+  {
+    "symbol": "RELIABLE",
+    "cmp": 113.38,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 115.0,
+    "last_red_open": 120.0
+  },
+  {
+    "symbol": "RELIGARE",
+    "cmp": 230.89,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 405.5,
-    "last_red_open": 414.0
+    "last_green_open": 229.0,
+    "last_red_open": 228.81
   },
   {
     "symbol": "REMSONSIND",
-    "cmp": 81.09,
+    "cmp": 79.49,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 83.1,
-    "last_red_open": 83.37
+    "last_red_open": 81.09
+  },
+  {
+    "symbol": "REPL",
+    "cmp": 41.53,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 47.09,
+    "last_red_open": 44.9
   },
   {
     "symbol": "REPRO",
-    "cmp": 282.5,
+    "cmp": 275.85,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 289.9,
-    "last_red_open": 289.4
+    "last_red_open": 284.95
   },
   {
-    "symbol": "RHETAN",
-    "cmp": 11.15,
+    "symbol": "RESPONIND",
+    "cmp": 130.82,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 12.5,
-    "last_red_open": 13.0
+    "last_green_open": 132.39,
+    "last_red_open": 133.87
   },
   {
-    "symbol": "RICOAUTO",
-    "cmp": 93.07,
+    "symbol": "RETAIL",
+    "cmp": 36.49,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 34.9,
+    "last_red_open": 36.3
+  },
+  {
+    "symbol": "RHFL",
+    "cmp": 1.31,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 97.57,
-    "last_red_open": 102.0
+    "last_green_open": 1.37,
+    "last_red_open": 1.38
+  },
+  {
+    "symbol": "RHL",
+    "cmp": 162.31,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 163.05,
+    "last_red_open": 163.0
   },
   {
     "symbol": "RIIL",
-    "cmp": 652.25,
+    "cmp": 640.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 683.0,
-    "last_red_open": 681.5
+    "last_red_open": 649.0
   },
   {
-    "symbol": "RITCO",
-    "cmp": 220.5,
+    "symbol": "RISHABH",
+    "cmp": 526.75,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 250.05,
-    "last_red_open": 226.05
+    "last_green_open": 556.75,
+    "last_red_open": 544.85
   },
   {
-    "symbol": "RKEC",
-    "cmp": 16.34,
+    "symbol": "RML",
+    "cmp": 1074.4,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 18.29,
-    "last_red_open": 17.34
+    "last_green_open": 1082.0,
+    "last_red_open": 1102.5
   },
   {
-    "symbol": "RKFORGE",
-    "cmp": 908.05,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 903.0,
-    "last_red_open": 825.0
-  },
-  {
-    "symbol": "ROSSELLIND",
-    "cmp": 45.2,
+    "symbol": "RNBDENIMS",
+    "cmp": 7.27,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 45.28,
-    "last_red_open": 44.78
+    "last_green_open": 7.38,
+    "last_red_open": 7.4
   },
   {
-    "symbol": "ROUTE",
-    "cmp": 416.7,
+    "symbol": "RPPL",
+    "cmp": 18.54,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 432.8,
-    "last_red_open": 435.2
+    "last_green_open": 21.97,
+    "last_red_open": 19.1
   },
   {
     "symbol": "RRKABEL",
-    "cmp": 1612.0,
+    "cmp": 1571.9,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1610.0,
-    "last_red_open": 1626.3
+    "last_green_open": 1611.1,
+    "last_red_open": 1605.2
+  },
+  {
+    "symbol": "RUCHINFRA",
+    "cmp": 4.45,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 4.72,
+    "last_red_open": 4.5
   },
   {
     "symbol": "RUDRA",
-    "cmp": 14.87,
+    "cmp": 14.02,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 15.3,
-    "last_red_open": 15.4
+    "last_red_open": 14.94
   },
   {
-    "symbol": "RVTH",
-    "cmp": 627.2,
+    "symbol": "RUPA",
+    "cmp": 110.33,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 638.0,
-    "last_red_open": 650.0
+    "last_green_open": 113.12,
+    "last_red_open": 112.2
   },
   {
     "symbol": "S&SPOWER",
-    "cmp": 251.2,
+    "cmp": 246.35,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 260.0,
-    "last_red_open": 274.35
+    "last_red_open": 250.0
   },
   {
-    "symbol": "SAFARI",
-    "cmp": 1742.6,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1637.1,
-    "last_red_open": 1559.0
-  },
-  {
-    "symbol": "SANDUMA",
-    "cmp": 151.2,
+    "symbol": "SADHNANIQ",
+    "cmp": 2.04,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 156.1,
-    "last_red_open": 156.0
+    "last_green_open": 2.55,
+    "last_red_open": 2.2
   },
   {
-    "symbol": "SASKEN",
-    "cmp": 2333.6,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 2145.9,
-    "last_red_open": 2150.0
-  },
-  {
-    "symbol": "SBCL",
-    "cmp": 1134.0,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1188.0,
-    "last_red_open": 1212.0
-  },
-  {
-    "symbol": "SCI",
-    "cmp": 206.31,
+    "symbol": "SAHYADRI",
+    "cmp": 272.4,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 248.5,
-    "last_red_open": 221.9
+    "last_green_open": 293.85,
+    "last_red_open": 285.0
+  },
+  {
+    "symbol": "SALONA",
+    "cmp": 236.07,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 244.0,
+    "last_red_open": 251.0
+  },
+  {
+    "symbol": "SAMPANN",
+    "cmp": 20.13,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 22.31,
+    "last_red_open": 21.0
+  },
+  {
+    "symbol": "SANATHAN",
+    "cmp": 637.95,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 625.0,
+    "last_red_open": 631.9
+  },
+  {
+    "symbol": "SANOFI",
+    "cmp": 3349.9,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 3300.1,
+    "last_red_open": 3300.8
+  },
+  {
+    "symbol": "SAURASHCEM",
+    "cmp": 44.04,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 46.0,
+    "last_red_open": 46.0
+  },
+  {
+    "symbol": "SBGLP",
+    "cmp": 19.1,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 20.11,
+    "last_red_open": 20.98
+  },
+  {
+    "symbol": "SCHAND",
+    "cmp": 120.16,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 123.69,
+    "last_red_open": 120.03
   },
   {
     "symbol": "SCILAL",
-    "cmp": 34.42,
+    "cmp": 34.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 35.25,
-    "last_red_open": 34.77
-  },
-  {
-    "symbol": "SCPL",
-    "cmp": 806.15,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 749.65,
-    "last_red_open": 750.0
+    "last_red_open": 34.56
   },
   {
     "symbol": "SDBL",
-    "cmp": 66.87,
+    "cmp": 63.8,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 69.25,
-    "last_red_open": 69.65
+    "last_red_open": 67.0
   },
   {
-    "symbol": "SEMAC",
-    "cmp": 202.33,
+    "symbol": "SEYAIND",
+    "cmp": 10.91,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 206.0,
-    "last_red_open": 206.41
-  },
-  {
-    "symbol": "SENCO",
-    "cmp": 274.5,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 296.0,
-    "last_red_open": 283.5
-  },
-  {
-    "symbol": "SESHAPAPER",
-    "cmp": 196.61,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 200.2,
-    "last_red_open": 203.3
-  },
-  {
-    "symbol": "SHAH",
-    "cmp": 2.3,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 2.5,
-    "last_red_open": 2.5
+    "last_green_open": 11.48,
+    "last_red_open": 11.58
   },
   {
     "symbol": "SHAILY",
-    "cmp": 3851.2,
+    "cmp": 3854.2,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 3454.0,
-    "last_red_open": 3536.7
-  },
-  {
-    "symbol": "SHANTIGOLD",
-    "cmp": 191.31,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 216.2,
-    "last_red_open": 205.01
+    "last_green_open": 3810.0,
+    "last_red_open": 3830.0
   },
   {
     "symbol": "SHARDACROP",
-    "cmp": 635.65,
+    "cmp": 623.95,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 662.0,
-    "last_red_open": 647.0
+    "last_red_open": 638.95
   },
   {
-    "symbol": "SHAREINDIA",
-    "cmp": 171.14,
+    "symbol": "SHEKHAWATI",
+    "cmp": 15.81,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 175.55,
-    "last_red_open": 168.98
+    "last_green_open": 19.64,
+    "last_red_open": 16.94
   },
   {
     "symbol": "SHEMAROO",
-    "cmp": 76.43,
+    "cmp": 73.22,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 77.9,
-    "last_red_open": 77.25
+    "last_red_open": 76.99
   },
   {
-    "symbol": "SHIVAMAUTO",
-    "cmp": 10.19,
+    "symbol": "SHIVAUM",
+    "cmp": 395.75,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 11.39,
-    "last_red_open": 11.3
+    "last_green_open": 545.0,
+    "last_red_open": 546.0
   },
   {
-    "symbol": "SHIVATEX",
-    "cmp": 144.04,
+    "symbol": "SHK",
+    "cmp": 124.49,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 148.0,
-    "last_red_open": 153.0
+    "last_green_open": 140.97,
+    "last_red_open": 127.28
+  },
+  {
+    "symbol": "SHRENIK",
+    "cmp": 0.23,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 0.25,
+    "last_red_open": 0.25
   },
   {
     "symbol": "SHREYANIND",
-    "cmp": 101.64,
+    "cmp": 102.0,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 106.0,
-    "last_red_open": 107.15
-  },
-  {
-    "symbol": "SHRIPISTON",
-    "cmp": 4519.4,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 4425.3,
-    "last_red_open": 4533.0
+    "last_red_open": 102.9
   },
   {
     "symbol": "SHRIRAMPPS",
-    "cmp": 63.19,
+    "cmp": 63.47,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 66.19,
-    "last_red_open": 65.82
+    "last_red_open": 63.61
+  },
+  {
+    "symbol": "SIEMENS",
+    "cmp": 3777.4,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 3775.0,
+    "last_red_open": 3770.0
   },
   {
     "symbol": "SIGMA",
-    "cmp": 38.85,
+    "cmp": 37.31,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 40.2,
-    "last_red_open": 40.56
-  },
-  {
-    "symbol": "SIL",
-    "cmp": 14.67,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 14.56,
-    "last_red_open": 14.49
+    "last_red_open": 38.85
   },
   {
     "symbol": "SILGO",
-    "cmp": 63.15,
+    "cmp": 65.43,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 67.06,
-    "last_red_open": 67.0
+    "last_red_open": 68.0
+  },
+  {
+    "symbol": "SILINV",
+    "cmp": 420.4,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 435.6,
+    "last_red_open": 426.75
+  },
+  {
+    "symbol": "SIMPLEXINF",
+    "cmp": 252.3,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 263.65,
+    "last_red_open": 267.2
   },
   {
     "symbol": "SINDHUTRAD",
-    "cmp": 18.8,
+    "cmp": 17.75,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 19.35,
-    "last_red_open": 17.96
+    "last_red_open": 18.58
   },
   {
     "symbol": "SINTERCOM",
-    "cmp": 66.01,
+    "cmp": 65.46,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 71.0,
-    "last_red_open": 69.4
+    "last_red_open": 66.01
   },
   {
     "symbol": "SIRCA",
-    "cmp": 398.5,
+    "cmp": 391.6,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 399.3,
-    "last_red_open": 401.0
+    "last_red_open": 398.5
   },
   {
-    "symbol": "SMLMAH",
-    "cmp": 4355.8,
+    "symbol": "SJVN",
+    "cmp": 67.63,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 53.01,
+    "last_red_open": 53.53
+  },
+  {
+    "symbol": "SKFINDIA",
+    "cmp": 1366.4,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 4545.0,
-    "last_red_open": 4349.0
+    "last_green_open": 1384.0,
+    "last_red_open": 1391.8
+  },
+  {
+    "symbol": "SKIPPER",
+    "cmp": 486.9,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 487.0,
+    "last_red_open": 495.75
+  },
+  {
+    "symbol": "SMARTLINK",
+    "cmp": 191.56,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 194.0,
+    "last_red_open": 198.78
+  },
+  {
+    "symbol": "SMCGLOBAL",
+    "cmp": 79.32,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 84.1,
+    "last_red_open": 85.5
   },
   {
     "symbol": "SMLT",
-    "cmp": 69.37,
+    "cmp": 66.49,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 71.0,
-    "last_red_open": 72.09
+    "last_red_open": 71.99
   },
   {
-    "symbol": "SOLARA",
-    "cmp": 775.3,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 740.0,
-    "last_red_open": 676.95
-  },
-  {
-    "symbol": "SOMICONVEY",
-    "cmp": 72.3,
+    "symbol": "SNOWMAN",
+    "cmp": 31.35,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 74.7,
-    "last_red_open": 72.52
+    "last_green_open": 34.85,
+    "last_red_open": 32.5
   },
   {
     "symbol": "SONAMLTD",
-    "cmp": 65.99,
+    "cmp": 65.09,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 65.9,
-    "last_red_open": 65.75
+    "last_green_open": 65.65,
+    "last_red_open": 67.7
   },
   {
-    "symbol": "SOTL",
-    "cmp": 541.35,
+    "symbol": "SONATSOFTW",
+    "cmp": 211.61,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 555.7,
-    "last_red_open": 568.55
+    "last_green_open": 215.8,
+    "last_red_open": 213.5
   },
   {
-    "symbol": "SPANDANA",
-    "cmp": 156.29,
+    "symbol": "SOUTHBANK",
+    "cmp": 46.87,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 165.33,
-    "last_red_open": 164.0
+    "last_green_open": 55.65,
+    "last_red_open": 51.05
   },
   {
-    "symbol": "SPECIALITY",
-    "cmp": 125.54,
+    "symbol": "SOUTHWEST",
+    "cmp": 142.94,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 128.99,
-    "last_red_open": 131.1
+    "last_green_open": 150.39,
+    "last_red_open": 150.03
   },
   {
-    "symbol": "SREEL",
-    "cmp": 242.4,
+    "symbol": "SPECTRUM",
+    "cmp": 3510.3,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 253.1,
-    "last_red_open": 250.0
+    "last_green_open": 3545.0,
+    "last_red_open": 3469.0
   },
   {
-    "symbol": "STALLION",
-    "cmp": 184.71,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 192.9,
-    "last_red_open": 183.1
+    "symbol": "SPENCERS",
+    "cmp": 17.66,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 18.97,
+    "last_red_open": 18.55
   },
   {
-    "symbol": "STARHEALTH",
-    "cmp": 632.2,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 612.35,
-    "last_red_open": 615.2
+    "symbol": "SPLPETRO",
+    "cmp": 639.05,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 668.0,
+    "last_red_open": 661.0
+  },
+  {
+    "symbol": "SRGHFL",
+    "cmp": 79.91,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 85.99,
+    "last_red_open": 83.07
+  },
+  {
+    "symbol": "SRM",
+    "cmp": 394.4,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 398.15,
+    "last_red_open": 415.0
   },
   {
     "symbol": "STARPAPER",
-    "cmp": 141.0,
+    "cmp": 141.65,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 145.0,
-    "last_red_open": 144.09
+    "last_red_open": 142.8
   },
   {
-    "symbol": "STERTOOLS",
-    "cmp": 185.52,
+    "symbol": "STEELXIND",
+    "cmp": 9.05,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 191.0,
-    "last_red_open": 200.0
+    "last_green_open": 9.92,
+    "last_red_open": 9.89
   },
   {
-    "symbol": "STLTECH",
-    "cmp": 536.05,
+    "symbol": "STOVEKRAFT",
+    "cmp": 684.95,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 533.0,
-    "last_red_open": 524.1
+    "last_green_open": 698.25,
+    "last_red_open": 713.7
   },
   {
-    "symbol": "STYL",
-    "cmp": 238.75,
+    "symbol": "SUMEETINDS",
+    "cmp": 9.11,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 262.85,
-    "last_red_open": 253.75
-  },
-  {
-    "symbol": "STYRENIX",
-    "cmp": 1804.4,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1769.2,
-    "last_red_open": 1782.0
+    "last_green_open": 9.49,
+    "last_red_open": 9.59
   },
   {
     "symbol": "SUMIT",
-    "cmp": 37.42,
+    "cmp": 34.67,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 38.31,
-    "last_red_open": 39.98
+    "last_red_open": 37.9
   },
   {
-    "symbol": "SUNPHARMA",
-    "cmp": 2160.0,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 2072.0,
-    "last_red_open": 1927.4
-  },
-  {
-    "symbol": "SUNTV",
-    "cmp": 574.4,
+    "symbol": "SUNCLAY",
+    "cmp": 932.9,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 591.25,
-    "last_red_open": 596.0
+    "last_green_open": 943.0,
+    "last_red_open": 952.6
   },
   {
-    "symbol": "SYRMA",
-    "cmp": 1663.0,
+    "symbol": "SUNTECK",
+    "cmp": 351.6,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 1595.0,
-    "last_red_open": 1608.8
+    "last_green_open": 344.0,
+    "last_red_open": 349.6
+  },
+  {
+    "symbol": "SUPERSPIN",
+    "cmp": 5.85,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 6.0,
+    "last_red_open": 6.19
+  },
+  {
+    "symbol": "SVPGLOB",
+    "cmp": 3.12,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 3.33,
+    "last_red_open": 3.34
+  },
+  {
+    "symbol": "SYNCOMF",
+    "cmp": 31.26,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 29.4,
+    "last_red_open": 30.4
+  },
+  {
+    "symbol": "TARMAT",
+    "cmp": 51.87,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 52.0,
+    "last_red_open": 53.61
+  },
+  {
+    "symbol": "TATAPOWER",
+    "cmp": 318.9,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 324.0,
+    "last_red_open": 323.0
+  },
+  {
+    "symbol": "TATASTEEL",
+    "cmp": 159.32,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 162.55,
+    "last_red_open": 161.13
+  },
+  {
+    "symbol": "TCIEXP",
+    "cmp": 337.65,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 342.95,
+    "last_red_open": 350.05
+  },
+  {
+    "symbol": "TCPLPACK",
+    "cmp": 4686.8,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 4100.0,
+    "last_red_open": 4145.0
+  },
+  {
+    "symbol": "TCS",
+    "cmp": 2500.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 2516.0,
+    "last_red_open": 2527.0
+  },
+  {
+    "symbol": "TEAMGTY",
+    "cmp": 203.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 220.5,
+    "last_red_open": 221.73
   },
   {
     "symbol": "TEAMLEASE",
-    "cmp": 956.8,
+    "cmp": 942.7,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 968.2,
-    "last_red_open": 981.0
+    "last_green_open": 956.0,
+    "last_red_open": 956.8
   },
   {
-    "symbol": "TECHM",
-    "cmp": 952.5,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 922.2,
-    "last_red_open": 955.2
+    "symbol": "TEGA",
+    "cmp": 1390.3,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1525.0,
+    "last_red_open": 1417.0
   },
   {
     "symbol": "TERASOFT",
-    "cmp": 238.6,
+    "cmp": 232.9,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 285.0,
-    "last_red_open": 274.4
+    "last_red_open": 239.0
   },
   {
-    "symbol": "THELEELA",
-    "cmp": 786.95,
+    "symbol": "TEXINFRA",
+    "cmp": 130.49,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 771.15,
-    "last_red_open": 708.0
+    "last_green_open": 124.14,
+    "last_red_open": 119.09
   },
   {
-    "symbol": "TNPETRO",
-    "cmp": 99.99,
+    "symbol": "TEXMOPIPES",
+    "cmp": 41.22,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 112.12,
-    "last_red_open": 108.0
+    "last_green_open": 44.6,
+    "last_red_open": 43.65
+  },
+  {
+    "symbol": "TFL",
+    "cmp": 10.95,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 11.11,
+    "last_red_open": 11.11
+  },
+  {
+    "symbol": "TGBHOTELS",
+    "cmp": 8.12,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 8.22,
+    "last_red_open": 8.26
+  },
+  {
+    "symbol": "THANGAMAYL",
+    "cmp": 3392.1,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 3504.2,
+    "last_red_open": 3500.0
+  },
+  {
+    "symbol": "TIINDIA",
+    "cmp": 2014.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 2095.0,
+    "last_red_open": 2062.4
+  },
+  {
+    "symbol": "TIJARIA",
+    "cmp": 4.31,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 4.58,
+    "last_red_open": 4.89
+  },
+  {
+    "symbol": "TIMKEN",
+    "cmp": 3144.5,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 3068.6,
+    "last_red_open": 3106.0
+  },
+  {
+    "symbol": "TIRUMALCHM",
+    "cmp": 98.69,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 119.05,
+    "last_red_open": 101.56
+  },
+  {
+    "symbol": "TITAN",
+    "cmp": 4845.0,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 4731.0,
+    "last_red_open": 4705.3
+  },
+  {
+    "symbol": "TNTELE",
+    "cmp": 8.91,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 9.22,
+    "last_red_open": 9.06
   },
   {
     "symbol": "TOLINS",
-    "cmp": 78.97,
+    "cmp": 77.27,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 81.0,
-    "last_red_open": 80.8
+    "last_red_open": 79.47
   },
   {
-    "symbol": "TRUALT",
-    "cmp": 226.35,
+    "symbol": "TORNTPOWER",
+    "cmp": 1140.3,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 279.0,
-    "last_red_open": 256.7
+    "last_green_open": 1162.6,
+    "last_red_open": 1163.0
   },
   {
-    "symbol": "TVSHLTD",
-    "cmp": 11539.0,
+    "symbol": "TPHQ",
+    "cmp": 0.42,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 12000.0,
-    "last_red_open": 12345.0
+    "last_green_open": 0.44,
+    "last_red_open": 0.44
   },
   {
-    "symbol": "UDS",
-    "cmp": 220.18,
+    "symbol": "TRANSRAILL",
+    "cmp": 382.7,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 406.0,
+    "last_red_open": 401.0
+  },
+  {
+    "symbol": "TRAVELFOOD",
+    "cmp": 1056.6,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1129.0,
+    "last_red_open": 1071.6
+  },
+  {
+    "symbol": "TVSELECT",
+    "cmp": 383.2,
     "monthly": "UP",
     "weekly": "UP",
     "daily": "UP",
     "trend": "UPWARD",
-    "last_green_open": 221.0,
-    "last_red_open": 226.55
+    "last_green_open": 355.0,
+    "last_red_open": 355.6
+  },
+  {
+    "symbol": "TVTODAY",
+    "cmp": 94.75,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 94.82,
+    "last_red_open": 99.35
+  },
+  {
+    "symbol": "UCAL",
+    "cmp": 128.73,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 130.2,
+    "last_red_open": 131.0
   },
   {
     "symbol": "UEL",
-    "cmp": 146.66,
+    "cmp": 135.91,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 154.07,
-    "last_red_open": 159.79
-  },
-  {
-    "symbol": "UFLEX",
-    "cmp": 521.95,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 572.0,
-    "last_red_open": 535.1
+    "last_red_open": 143.5
   },
   {
     "symbol": "UGARSUGAR",
-    "cmp": 38.97,
+    "cmp": 37.75,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 39.23,
-    "last_red_open": 39.11
+    "last_red_open": 38.72
   },
   {
-    "symbol": "UNIPARTS",
-    "cmp": 647.0,
+    "symbol": "UMESLTD",
+    "cmp": 4.13,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 724.5,
-    "last_red_open": 682.0
+    "last_green_open": 4.16,
+    "last_red_open": 4.17
+  },
+  {
+    "symbol": "UNIINFO",
+    "cmp": 10.41,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 11.5,
+    "last_red_open": 12.27
+  },
+  {
+    "symbol": "UNIVASTU",
+    "cmp": 126.46,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 127.92,
+    "last_red_open": 133.8
+  },
+  {
+    "symbol": "UNIVCABLES",
+    "cmp": 993.2,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 999.9,
+    "last_red_open": 1040.0
   },
   {
     "symbol": "UPL",
-    "cmp": 498.5,
+    "cmp": 486.3,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 549.0,
-    "last_red_open": 513.05
+    "last_red_open": 499.75
   },
   {
-    "symbol": "URAVIDEF",
-    "cmp": 92.88,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 98.02,
-    "last_red_open": 95.5
-  },
-  {
-    "symbol": "USHAMART",
-    "cmp": 444.25,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 443.0,
-    "last_red_open": 436.0
+    "symbol": "URBANCO",
+    "cmp": 206.8,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 192.33,
+    "last_red_open": 204.02
   },
   {
     "symbol": "USK",
-    "cmp": 16.98,
+    "cmp": 16.53,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 18.15,
-    "last_red_open": 18.0
+    "last_green_open": 17.0,
+    "last_red_open": 17.36
+  },
+  {
+    "symbol": "UTKARSHBNK",
+    "cmp": 9.91,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 10.19,
+    "last_red_open": 10.16
   },
   {
     "symbol": "V2RETAIL",
-    "cmp": 131.0,
+    "cmp": 124.6,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 138.6,
-    "last_red_open": 137.86
+    "last_green_open": 130.91,
+    "last_red_open": 130.8
   },
   {
-    "symbol": "VAIBHAVGBL",
-    "cmp": 148.15,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 153.14,
-    "last_red_open": 158.7
+    "symbol": "VADILALIND",
+    "cmp": 7903.5,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 7234.0,
+    "last_red_open": 7369.0
   },
   {
-    "symbol": "VENKEYS",
-    "cmp": 1309.2,
+    "symbol": "VAKRANGEE",
+    "cmp": 4.71,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 1382.9,
-    "last_red_open": 1350.1
+    "last_green_open": 4.91,
+    "last_red_open": 4.9
+  },
+  {
+    "symbol": "VARDHACRLC",
+    "cmp": 38.28,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 38.7,
+    "last_red_open": 38.77
+  },
+  {
+    "symbol": "VEDL",
+    "cmp": 222.8,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 228.0,
+    "last_red_open": 224.39
   },
   {
     "symbol": "VERANDA",
-    "cmp": 15.95,
+    "cmp": 14.63,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 16.99,
-    "last_red_open": 17.8
+    "last_green_open": 15.29,
+    "last_red_open": 16.51
   },
   {
-    "symbol": "VIDYAWIRES",
-    "cmp": 66.47,
+    "symbol": "VESUVIUS",
+    "cmp": 355.35,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 68.98,
-    "last_red_open": 70.49
+    "last_green_open": 356.5,
+    "last_red_open": 358.0
+  },
+  {
+    "symbol": "VGL",
+    "cmp": 22.89,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 20.45,
+    "last_red_open": 20.49
+  },
+  {
+    "symbol": "VGUARD",
+    "cmp": 276.25,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 284.95,
+    "last_red_open": 292.55
   },
   {
     "symbol": "VIKASLIFE",
-    "cmp": 1.08,
+    "cmp": 1.05,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 1.1,
-    "last_red_open": 1.11
+    "last_red_open": 1.08
   },
   {
-    "symbol": "VINDHYATEL",
-    "cmp": 2229.2,
+    "symbol": "VIKRAN",
+    "cmp": 48.63,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 2215.0,
-    "last_red_open": 2251.6
+    "last_green_open": 49.25,
+    "last_red_open": 49.65
   },
   {
-    "symbol": "VIPIND",
-    "cmp": 224.1,
+    "symbol": "VINEETLAB",
+    "cmp": 35.95,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 227.85,
-    "last_red_open": 229.61
+    "last_green_open": 39.16,
+    "last_red_open": 41.15
+  },
+  {
+    "symbol": "VIPCLOTHNG",
+    "cmp": 15.32,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 15.9,
+    "last_red_open": 16.58
+  },
+  {
+    "symbol": "VIRINCHI",
+    "cmp": 11.73,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 12.3,
+    "last_red_open": 12.1
+  },
+  {
+    "symbol": "VISHWARAJ",
+    "cmp": 4.24,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 4.84,
+    "last_red_open": 4.29
   },
   {
     "symbol": "VLEGOV",
-    "cmp": 6.98,
+    "cmp": 6.49,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 7.03,
-    "last_red_open": 7.78
+    "last_red_open": 7.0
   },
   {
-    "symbol": "VSTTILLERS",
-    "cmp": 3221.6,
+    "symbol": "VMART",
+    "cmp": 734.95,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 3315.0,
-    "last_red_open": 3212.3
+    "last_green_open": 777.4,
+    "last_red_open": 748.3
+  },
+  {
+    "symbol": "VPRPL",
+    "cmp": 22.14,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 24.31,
+    "last_red_open": 23.49
+  },
+  {
+    "symbol": "VSSL",
+    "cmp": 425.5,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 416.0,
+    "last_red_open": 414.3
+  },
+  {
+    "symbol": "WAAREEENER",
+    "cmp": 1929.2,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 2368.0,
+    "last_red_open": 2001.0
   },
   {
     "symbol": "WAAREEINDO",
-    "cmp": 164.49,
-    "monthly": "DOWN",
-    "weekly": "DOWN",
-    "daily": "DOWN",
-    "trend": "DOWNWARD",
-    "last_green_open": 200.42,
-    "last_red_open": 193.0
-  },
-  {
-    "symbol": "WALCHANNAG",
     "cmp": 159.92,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
+    "last_green_open": 200.42,
+    "last_red_open": 165.3
+  },
+  {
+    "symbol": "WAAREERTL",
+    "cmp": 634.1,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 700.05,
+    "last_red_open": 672.35
+  },
+  {
+    "symbol": "WABAG",
+    "cmp": 1886.3,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 1844.6,
+    "last_red_open": 1856.1
+  },
+  {
+    "symbol": "WAKEFIT",
+    "cmp": 153.25,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 144.96,
+    "last_red_open": 152.1
+  },
+  {
+    "symbol": "WALCHANNAG",
+    "cmp": 154.62,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
     "last_green_open": 176.33,
-    "last_red_open": 176.65
+    "last_red_open": 160.0
+  },
+  {
+    "symbol": "WEALTH",
+    "cmp": 804.05,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 805.0,
+    "last_red_open": 809.35
+  },
+  {
+    "symbol": "WEIZMANIND",
+    "cmp": 59.83,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 63.0,
+    "last_red_open": 62.48
+  },
+  {
+    "symbol": "WENDT",
+    "cmp": 6522.0,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 6606.0,
+    "last_red_open": 6592.0
+  },
+  {
+    "symbol": "WEWIN",
+    "cmp": 41.21,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 41.75,
+    "last_red_open": 42.0
+  },
+  {
+    "symbol": "WHIRLPOOL",
+    "cmp": 749.5,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 803.55,
+    "last_red_open": 781.75
+  },
+  {
+    "symbol": "WONDERLA",
+    "cmp": 493.4,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 478.3,
+    "last_red_open": 473.1
+  },
+  {
+    "symbol": "WORTHPERI",
+    "cmp": 133.91,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 139.13,
+    "last_red_open": 138.0
+  },
+  {
+    "symbol": "XCHANGING",
+    "cmp": 54.59,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 58.0,
+    "last_red_open": 56.37
+  },
+  {
+    "symbol": "XTGLOBAL",
+    "cmp": 25.39,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 28.15,
+    "last_red_open": 26.21
+  },
+  {
+    "symbol": "YUKEN",
+    "cmp": 1007.7,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 1015.8,
+    "last_red_open": 1005.5
   },
   {
     "symbol": "ZEEL",
-    "cmp": 61.62,
+    "cmp": 59.54,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 67.7,
-    "last_red_open": 65.9
+    "last_red_open": 61.62
   },
   {
-    "symbol": "ZENTEC",
-    "cmp": 1916.7,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 1859.0,
-    "last_red_open": 1860.0
-  },
-  {
-    "symbol": "ZODIAC",
-    "cmp": 182.31,
+    "symbol": "ZEELEARN",
+    "cmp": 5.63,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
-    "last_green_open": 185.0,
-    "last_red_open": 189.0
+    "last_green_open": 5.69,
+    "last_red_open": 5.8
+  },
+  {
+    "symbol": "ZEEMEDIA",
+    "cmp": 6.26,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 6.89,
+    "last_red_open": 6.45
+  },
+  {
+    "symbol": "ZFCVINDIA",
+    "cmp": 1930.3,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 2028.6,
+    "last_red_open": 1999.4
+  },
+  {
+    "symbol": "ZIMLAB",
+    "cmp": 172.9,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 152.58,
+    "last_red_open": 155.0
+  },
+  {
+    "symbol": "ZUARI",
+    "cmp": 176.22,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 177.71,
+    "last_red_open": 178.0
   },
   {
     "symbol": "ZUARIIND",
-    "cmp": 219.97,
+    "cmp": 215.84,
     "monthly": "DOWN",
     "weekly": "DOWN",
     "daily": "DOWN",
     "trend": "DOWNWARD",
     "last_green_open": 232.21,
-    "last_red_open": 225.23
+    "last_red_open": 219.2
   }
 ]
