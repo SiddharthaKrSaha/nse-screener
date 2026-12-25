@@ -30,6 +30,16 @@
     "last_red_open": 7535.0
   },
   {
+    "symbol": "ABCOTS",
+    "cmp": 136.7,
+    "monthly": "DOWN",
+    "weekly": "DOWN",
+    "daily": "DOWN",
+    "trend": "DOWNWARD",
+    "last_green_open": 147.9,
+    "last_red_open": 139.12
+  },
+  {
     "symbol": "ABFRL",
     "cmp": 32.97,
     "monthly": "DOWN",
@@ -3290,16 +3300,6 @@
     "last_red_open": 131.89
   },
   {
-    "symbol": "RETAIL",
-    "cmp": 37.21,
-    "monthly": "UP",
-    "weekly": "UP",
-    "daily": "UP",
-    "trend": "UPWARD",
-    "last_green_open": 34.9,
-    "last_red_open": 36.3
-  },
-  {
     "symbol": "RHL",
     "cmp": 161.37,
     "monthly": "DOWN",
@@ -4308,6 +4308,16 @@
     "trend": "DOWNWARD",
     "last_green_open": 4.16,
     "last_red_open": 4.38
+  },
+  {
+    "symbol": "UMIYA-MRO",
+    "cmp": 100.23,
+    "monthly": "UP",
+    "weekly": "UP",
+    "daily": "UP",
+    "trend": "UPWARD",
+    "last_green_open": 97.02,
+    "last_red_open": 99.99
   },
   {
     "symbol": "UPL",
