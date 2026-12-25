@@ -2277,11 +2277,15 @@
       {
         "open": 139.12,
         "close": 136.05
+      },
+      {
+        "open": 137.5,
+        "close": 136.7
       }
     ],
     "trend": "DOWN",
     "last_green_open": 147.9,
-    "last_red_open": 140.98
+    "last_red_open": 139.12
   },
   {
     "symbol": "ABDL",
@@ -2715,8 +2719,8 @@
         "close": 41.0
       },
       {
-        "open": 40.18,
-        "close": 40.19
+        "open": 41.0,
+        "close": 41.0
       }
     ],
     "trend": "SIDEWAYS",
@@ -4299,8 +4303,8 @@
         "close": 70.4
       },
       {
-        "open": 69.0,
-        "close": 69.0
+        "open": 70.4,
+        "close": 70.4
       }
     ],
     "trend": "SIDEWAYS",
@@ -17937,6 +17941,10 @@
       {
         "open": 0.28,
         "close": 0.28
+      },
+      {
+        "open": 0.28,
+        "close": 0.28
       }
     ],
     "trend": "SIDEWAYS",
@@ -20047,11 +20055,11 @@
         "close": 644.85
       },
       {
-        "open": 644.85,
+        "open": 634.4,
         "close": 634.4
       }
     ],
-    "trend": "DOWN",
+    "trend": "SIDEWAYS",
     "last_green_open": 639.0,
     "last_red_open": null
   },
@@ -33949,6 +33957,10 @@
       {
         "open": 1.6,
         "close": 1.6
+      },
+      {
+        "open": 1.6,
+        "close": 1.6
       }
     ],
     "trend": "SIDEWAYS",
@@ -37025,6 +37037,10 @@
       {
         "open": 0.92,
         "close": 0.92
+      },
+      {
+        "open": 0.92,
+        "close": 0.92
       }
     ],
     "trend": "SIDEWAYS",
@@ -39925,10 +39941,14 @@
       {
         "open": 61.2,
         "close": 61.88
+      },
+      {
+        "open": 61.88,
+        "close": 61.88
       }
     ],
     "trend": "SIDEWAYS",
-    "last_green_open": 61.17,
+    "last_green_open": 61.2,
     "last_red_open": 62.7
   },
   {
@@ -45390,6 +45410,10 @@
   {
     "symbol": "DIL",
     "data": [
+      {
+        "open": 0.65,
+        "close": 0.65
+      },
       {
         "open": 0.65,
         "close": 0.65
@@ -70365,11 +70389,15 @@
       {
         "open": 335.0,
         "close": 330.1
+      },
+      {
+        "open": 331.8,
+        "close": 323.25
       }
     ],
     "trend": "DOWN",
     "last_green_open": 348.0,
-    "last_red_open": 346.9
+    "last_red_open": 335.0
   },
   {
     "symbol": "HEIDELBERG",
@@ -72885,6 +72913,10 @@
       {
         "open": 420.2,
         "close": 420.2
+      },
+      {
+        "open": 420.2,
+        "close": 420.2
       }
     ],
     "trend": "SIDEWAYS",
@@ -75345,11 +75377,15 @@
       {
         "open": 449.65,
         "close": 446.3
+      },
+      {
+        "open": 449.0,
+        "close": 447.25
       }
     ],
     "trend": "DOWN",
     "last_green_open": 453.8,
-    "last_red_open": 453.9
+    "last_red_open": 449.65
   },
   {
     "symbol": "ICIL",
@@ -77705,6 +77741,10 @@
       {
         "open": 4.68,
         "close": 4.68
+      },
+      {
+        "open": 4.59,
+        "close": 4.59
       },
       {
         "open": 4.59,
@@ -90033,6 +90073,10 @@
       {
         "open": 144.99,
         "close": 144.99
+      },
+      {
+        "open": 144.99,
+        "close": 144.99
       }
     ],
     "trend": "SIDEWAYS",
@@ -97685,10 +97729,14 @@
       {
         "open": 8.42,
         "close": 8.5
+      },
+      {
+        "open": 8.7,
+        "close": 8.56
       }
     ],
-    "trend": "UP",
-    "last_green_open": 8.35,
+    "trend": "SIDEWAYS",
+    "last_green_open": 8.42,
     "last_red_open": 8.48
   },
   {
@@ -98200,6 +98248,10 @@
       },
       {
         "open": 3.52,
+        "close": 3.53
+      },
+      {
+        "open": 3.53,
         "close": 3.53
       },
       {
@@ -110289,6 +110341,10 @@
       {
         "open": 0.89,
         "close": 0.89
+      },
+      {
+        "open": 0.89,
+        "close": 0.89
       }
     ],
     "trend": "SIDEWAYS",
@@ -114773,6 +114829,10 @@
       {
         "open": 1.34,
         "close": 1.34
+      },
+      {
+        "open": 1.34,
+        "close": 1.34
       }
     ],
     "trend": "SIDEWAYS",
@@ -115563,7 +115623,7 @@
         "close": 145.64
       },
       {
-        "open": 143.0,
+        "open": 144.0,
         "close": 144.0
       }
     ],
@@ -120313,10 +120373,14 @@
       {
         "open": 55.0,
         "close": 55.22
+      },
+      {
+        "open": 55.22,
+        "close": 55.22
       }
     ],
     "trend": "SIDEWAYS",
-    "last_green_open": 59.0,
+    "last_green_open": 55.0,
     "last_red_open": 58.0
   },
   {
@@ -123389,6 +123453,10 @@
       {
         "open": 3.41,
         "close": 3.41
+      },
+      {
+        "open": 3.41,
+        "close": 3.41
       }
     ],
     "trend": "SIDEWAYS",
@@ -125411,8 +125479,8 @@
         "close": 1.47
       },
       {
-        "open": 1.45,
-        "close": 1.45
+        "open": 1.47,
+        "close": 1.47
       }
     ],
     "trend": "SIDEWAYS",
@@ -135529,11 +135597,15 @@
       {
         "open": 12.6,
         "close": 12.57
+      },
+      {
+        "open": 12.57,
+        "close": 12.57
       }
     ],
     "trend": "SIDEWAYS",
     "last_green_open": 12.44,
-    "last_red_open": 12.72
+    "last_red_open": 12.6
   },
   {
     "symbol": "PSB",
@@ -142127,11 +142199,11 @@
         "close": 36.49
       },
       {
-        "open": 35.77,
+        "open": 37.21,
         "close": 37.21
       }
     ],
-    "trend": "UP",
+    "trend": "SIDEWAYS",
     "last_green_open": 34.9,
     "last_red_open": 36.3
   },
@@ -143973,10 +144045,14 @@
       {
         "open": 36.61,
         "close": 36.91
+      },
+      {
+        "open": 37.0,
+        "close": 36.92
       }
     ],
     "trend": "SIDEWAYS",
-    "last_green_open": 38.3,
+    "last_green_open": 36.61,
     "last_red_open": 38.0
   },
   {
@@ -146873,6 +146949,10 @@
       {
         "open": 132.6,
         "close": 132.6
+      },
+      {
+        "open": 132.6,
+        "close": 132.6
       }
     ],
     "trend": "SIDEWAYS",
@@ -148994,6 +149074,10 @@
   {
     "symbol": "SANCO",
     "data": [
+      {
+        "open": 2.9,
+        "close": 2.9
+      },
       {
         "open": 2.9,
         "close": 2.9
@@ -152488,6 +152572,10 @@
       },
       {
         "open": 21.16,
+        "close": 19.99
+      },
+      {
+        "open": 19.99,
         "close": 19.99
       },
       {
@@ -170181,11 +170269,15 @@
       {
         "open": 289.65,
         "close": 288.7
+      },
+      {
+        "open": 284.0,
+        "close": 287.7
       }
     ],
-    "trend": "DOWN",
+    "trend": "SIDEWAYS",
     "last_green_open": 289.35,
-    "last_red_open": 290.0
+    "last_red_open": 289.65
   },
   {
     "symbol": "TAKE",
@@ -181177,10 +181269,14 @@
       {
         "open": 97.02,
         "close": 99.36
+      },
+      {
+        "open": 98.0,
+        "close": 100.23
       }
     ],
-    "trend": "SIDEWAYS",
-    "last_green_open": 97.0,
+    "trend": "UP",
+    "last_green_open": 97.02,
     "last_red_open": 99.99
   },
   {
@@ -191205,9 +191301,13 @@
       {
         "open": 42.0,
         "close": 41.21
+      },
+      {
+        "open": 41.21,
+        "close": 41.21
       }
     ],
-    "trend": "DOWN",
+    "trend": "SIDEWAYS",
     "last_green_open": 41.75,
     "last_red_open": 42.0
   },
@@ -191553,6 +191653,10 @@
       {
         "open": 20.83,
         "close": 20.83
+      },
+      {
+        "open": 20.83,
+        "close": 20.83
       }
     ],
     "trend": "SIDEWAYS",
@@ -191738,6 +191842,10 @@
   {
     "symbol": "WINSOME",
     "data": [
+      {
+        "open": 836.67,
+        "close": 836.67
+      },
       {
         "open": 836.67,
         "close": 836.67
